@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hansei Ichiran page viewer</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="viewer.css?v=v2-2">
+  <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.0/build/openseadragon/openseadragon.min.js"></script>
+</head>
+<body>
+  <header class="viewer-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">藩</span>
+      <div class="brand-text">
+        <h1><a class="brand-link" href="../index.html">Hansei Ichiran</a></h1>
+        <p class="brand-sub">Page viewer: the survey of the domains of 1869–70, as printed in 1928–29</p>
+      </div>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language of the notes">
+      <span class="lang-toggle-label">Notes in</span>
+      <button class="lang-btn" data-lang="modern_jp" title="Modern Japanese reading. The printed characters are shown in each figure's detail.">日本語 <small>JP</small></button>
+      <button class="lang-btn is-active" data-lang="en" title="English">English</button>
+    </div>
+  </header>
+
+  <nav class="page-nav" aria-label="Pages">
+    <div class="nav-row nav-row-pages">
+      <button id="prev-page" class="nav-arrow" disabled aria-label="Previous page">‹</button>
+      <button id="list-toggle" class="list-toggle" aria-expanded="false" aria-controls="page-list">Pages <span aria-hidden="true">▾</span></button>
+      <button id="next-page" class="nav-arrow" aria-label="Next page">›</button>
+      <span class="page-count" id="page-count" aria-live="polite"></span>
+    </div>
+    <div class="nav-row nav-row-find">
+      <div class="search-wrap">
+        <label class="visually-hidden" for="domain-search">Find a domain</label>
+        <input id="domain-search" type="search" placeholder="Find a domain: Saga, 佐賀, 佐嘉…" autocomplete="off" spellcheck="false" aria-controls="search-results">
+        <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+      </div>
+      <label class="visually-hidden" for="fascicle-filter">Fascicle</label>
+      <select id="fascicle-filter" aria-label="Show pages of one fascicle">
+        <option value="all">All fascicles</option>
+        <option value="0">Front matter</option>
+        <option value="1">Fascicle 1</option>
+        <option value="2">Fascicle 2</option>
+        <option value="3">Fascicle 3</option>
+        <option value="4">Fascicle 4</option>
+        <option value="5">Fascicle 5</option>
+        <option value="6">Fascicle 6</option>
+        <option value="7">Fascicle 7</option>
+        <option value="8">Fascicle 8</option>
+        <option value="9">Fascicle 9</option>
+      </select>
+      <span class="narrow-chip" id="narrow-chip" hidden>
+        <span id="narrow-label"></span>
+        <button id="narrow-clear" type="button">All pages</button>
+      </span>
+    </div>
+    <div id="page-list" class="page-list" hidden></div>
+  </nav>
+
+  <main class="viewer-main">
+    <!-- the page image (OpenSeadragon) -->
+    <section class="page-pane">
+      <div id="osd" class="osd-canvas" role="img" aria-label="Page image"></div>
+
+      <div class="osd-controls">
+        <button id="zoom-in" title="Zoom in (+)" aria-label="Zoom in">＋</button>
+        <button id="zoom-out" title="Zoom out (−)" aria-label="Zoom out">－</button>
+        <button id="zoom-home" title="Fit the page (0)" aria-label="Fit the page">⤢</button>
+      </div>
+
+      <div id="osd-tip" class="osd-tip" hidden></div>
+
+      <div class="image-meta"><small id="image-caption"></small></div>
+    </section>
+
+    <!-- page summary and the figures on this page -->
+    <aside class="data-pane">
+      <section class="page-summary card" id="page-summary"></section>
+
+      <div class="data-head">
+        <h2>Figures on this page</h2>
+        <p class="data-help">
+          Hover a row to highlight its box on the page, or hover a box on the page to find its row.
+          <strong>Click</strong> either one to zoom to it and open its detail.
+          Rows with a dot <span class="dot-anno" aria-hidden="true"></span> are boxed on the page.
+        </p>
+        <p class="data-note" id="figure-note" hidden></p>
+      </div>
+
+      <table class="extract-table">
+        <thead>
+          <tr>
+            <th>Printed label</th>
+            <th id="col2-head">English</th>
+            <th class="num">Figure</th>
+            <th>Unit</th>
+          </tr>
+        </thead>
+        <tbody id="extract-rows"></tbody>
+      </table>
+    </aside>
+  </main>
+
+  <!-- detail window -->
+  <div id="detail-modal" class="detail-modal" hidden>
+    <div class="detail-modal-inner" role="dialog" aria-modal="true" aria-labelledby="detail-master">
+      <button class="detail-close" id="detail-close" title="Close (Esc)" aria-label="Close">×</button>
+      <div class="detail-grid">
+        <div class="detail-text">
+          <div class="detail-field">
+            <div class="detail-label">Label</div>
+            <div class="detail-master" id="detail-master"></div>
+          </div>
+          <div class="detail-field">
+            <div class="detail-label">As printed <span class="detail-label-jp">原文</span></div>
+            <div class="detail-kanji" id="detail-kanji"></div>
+          </div>
+          <div class="detail-field">
+            <div class="detail-label">Modern Japanese reading <span class="detail-label-jp">現代語</span></div>
+            <div class="detail-modern-jp" id="detail-modern-jp"></div>
+          </div>
+          <div class="detail-field">
+            <div class="detail-label">English</div>
+            <div class="detail-en" id="detail-en"></div>
+          </div>
+          <div class="detail-field">
+            <div class="detail-label">Figure</div>
+            <div class="detail-value" id="detail-value"></div>
+          </div>
+        </div>
+        <div class="detail-crop-wrap">
+          <div class="detail-label">On the page</div>
+          <canvas id="detail-crop" role="img" aria-label=""></canvas>
+          <button class="detail-zoom-link" id="detail-zoom-link" title="Zoom the page to this box">⤢ Zoom on page</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="viewer.js?v=v2-2"></script>
+</body>
+</html>

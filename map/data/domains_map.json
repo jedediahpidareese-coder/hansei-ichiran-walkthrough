@@ -1,0 +1,3697 @@
+{
+"n_drawn": 169,
+"attribution": "Outlines: Japan Historical GIS, Tokugawa and Edo Maps, ed. Lex Berman, CHGIS 2004 (CC BY-NC-SA 4.0)",
+"layers": [
+{
+"id": "yield",
+"label": "Assessed yield (草高, gross assessed yield)",
+"unit": "koku",
+"year": "for the governors appointed in 1869-70, as the table of domain governors (知藩事表) printed in 1886 gives it",
+"source_title": "Table of the domain governors (知藩事表), 1886",
+"source_page": "chihanjihyo-1886",
+"decimals": 0,
+"tier": "source_printed",
+"n_filled": 169,
+"n_missing": 0,
+"breaks": [
+20000.0,
+30000.0,
+60000.0,
+102623.2
+],
+"min": 10000.0,
+"max": 1022700.0
+},
+{
+"id": "population",
+"label": "Population (人口)",
+"unit": "persons",
+"year": "1869-70, as the domain returned it to the survey",
+"source_title": "The Hansei Ichiran (藩制一覽表)",
+"source_page": "hansei-ichiran",
+"decimals": 0,
+"tier": "hi_printed",
+"n_filled": 154,
+"n_missing": 15,
+"breaks": [
+20361.4,
+33502.2,
+65262.4,
+148571.8
+],
+"min": 6472.0,
+"max": 997669.0
+},
+{
+"id": "shizoku",
+"label": "士族 (shizoku, retainers of the regular samurai rank)",
+"unit": "persons",
+"year": "1869-70, as the domain returned it to the survey",
+"source_title": "The Hansei Ichiran (藩制一覽表)",
+"source_page": "hansei-ichiran",
+"decimals": 0,
+"tier": "hi_printed",
+"n_filled": 154,
+"n_missing": 15,
+"breaks": [
+704.6,
+1253.0,
+2135.4,
+4649.4
+],
+"min": 129.0,
+"max": 192949.0
+},
+{
+"id": "troops",
+"label": "Troops (volume 2's count where volume 2 prints one)",
+"unit": "persons",
+"year": "1869-70, as the domain returned it to the survey",
+"source_title": "The Hansei Ichiran (藩制一覽表)",
+"source_page": "hansei-ichiran",
+"decimals": 1,
+"tier": "hi_derived",
+"n_filled": 154,
+"n_missing": 15,
+"breaks": [
+158.4,
+304.4,
+575.0,
+1226.4
+],
+"min": 15.0,
+"max": 9000.0
+},
+{
+"id": "pension1873",
+"label": "House stipend being paid (現今高)",
+"unit": "koku",
+"year": "1873, as the Ministry of Finance's inquiry of December 1873 writes it",
+"source_title": "Inquiry on the house stipends of the former daimyo houses, December 1873",
+"source_page": "karoku-1873",
+"decimals": 1,
+"tier": "source_printed",
+"n_filled": 169,
+"n_missing": 0,
+"breaks": [
+726.0,
+1359.2,
+2562.8,
+5490.2
+],
+"min": 253.0,
+"max": 63688.0
+},
+{
+"id": "debt1876",
+"label": "Debt the domain declared (藩債届高)",
+"unit": "yen",
+"year": "as the Ministry of Finance's table of February 1876 prints it",
+"source_title": "Table of new and old public bonds, domain by domain, February 1876",
+"source_page": "debt-1876",
+"decimals": 0,
+"tier": "source_printed",
+"n_filled": 164,
+"n_missing": 5,
+"breaks": [
+51520.083,
+104210.576,
+216353.097,
+472947.631
+],
+"min": 1101.346,
+"max": 3868199.07
+},
+{
+"id": "bond1876",
+"label": "Commutation bond the house received",
+"unit": "yen",
+"year": "1876, as Ishikawa (1972), Table 5, prints it",
+"source_title": "Ishikawa (1972), Table 5",
+"source_page": "ishikawa-1972",
+"decimals": 0,
+"tier": "source_printed",
+"n_filled": 169,
+"n_missing": 0,
+"breaks": [
+24713.697,
+46893.679,
+86066.365,
+169281.853
+],
+"min": 8953.373,
+"max": 1322845.285
+}
+],
+"domains": {
+"ichinoseki": {
+"row": 3,
+"names": {
+"modern": "一関藩",
+"romanized": "Ichinoseki",
+"vol1": "一關藩",
+"vol2": "一関藩"
+},
+"seat_1869": "陸中一ノ關",
+"lord_1869": "田村鎭丸",
+"viewer": true,
+"v": {
+"yield": 27000.0,
+"population": 26123.0,
+"shizoku": 1658.0,
+"troops": 292.0,
+"pension1873": 1121.0,
+"debt1876": 1101.346,
+"bond1876": 24458.31
+}
+},
+"nanokaichi": {
+"row": 5,
+"names": {
+"modern": "七日市藩",
+"romanized": "Nanokaichi",
+"vol1": "七日市藩",
+"vol2": ""
+},
+"seat_1869": "上野七日市",
+"lord_1869": "前田丹後守",
+"viewer": true,
+"v": {
+"yield": 10014.0,
+"population": 6472.0,
+"shizoku": null,
+"troops": 124.0,
+"pension1873": 260.0,
+"debt1876": 46482.954,
+"bond1876": 12156.81
+}
+},
+"miharu": {
+"row": 8,
+"names": {
+"modern": "三春藩",
+"romanized": "Miharu",
+"vol1": "",
+"vol2": "三春藩"
+},
+"seat_1869": "磐城三春",
+"lord_1869": "秋田信濃守",
+"viewer": true,
+"v": {
+"yield": 50000.0,
+"population": 38619.0,
+"shizoku": 1587.0,
+"troops": 314.0,
+"pension1873": 1258.0,
+"debt1876": 152630.709,
+"bond1876": 30765.274
+}
+},
+"miike": {
+"row": 9,
+"names": {
+"modern": "三池藩",
+"romanized": "Miike",
+"vol1": "",
+"vol2": "三池藩"
+},
+"seat_1869": "筑後三池",
+"lord_1869": "立花出雲守",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 8961.0,
+"shizoku": 503.0,
+"troops": 106.0,
+"pension1873": 413.0,
+"debt1876": 64498.5,
+"bond1876": 13904.273
+}
+},
+"sanda": {
+"row": 10,
+"names": {
+"modern": "三田藩",
+"romanized": "Sanda",
+"vol1": "",
+"vol2": "三田藩"
+},
+"seat_1869": "攝津三田",
+"lord_1869": "九鬼長門守",
+"viewer": true,
+"v": {
+"yield": 36000.0,
+"population": 20332.0,
+"shizoku": 667.0,
+"troops": 240.0,
+"pension1873": 1529.0,
+"debt1876": 66204.885,
+"bond1876": 52020.603
+}
+},
+"kaminoyama": {
+"row": 12,
+"names": {
+"modern": "上山藩",
+"romanized": "Kaminoyama",
+"vol1": "上ノ山藩",
+"vol2": "上ノ山藩"
+},
+"seat_1869": "羽前上ノ山",
+"lord_1869": "松平豊熊",
+"viewer": true,
+"v": {
+"yield": 22000.0,
+"population": 31399.0,
+"shizoku": 625.0,
+"troops": 15.0,
+"pension1873": 1049.0,
+"debt1876": 83750.463,
+"bond1876": 21071.639
+}
+},
+"ueda": {
+"row": 13,
+"names": {
+"modern": "上田藩",
+"romanized": "Ueda",
+"vol1": "上田藩",
+"vol2": "上田藩"
+},
+"seat_1869": "信濃上田",
+"lord_1869": "松平伊賀守",
+"viewer": true,
+"v": {
+"yield": 53000.0,
+"population": 62572.0,
+"shizoku": 1886.0,
+"troops": 549.0,
+"pension1873": 2281.0,
+"debt1876": 252989.955,
+"bond1876": 91433.674
+}
+},
+"shimodate": {
+"row": 15,
+"names": {
+"modern": "下館藩",
+"romanized": "Shimodate",
+"vol1": "",
+"vol2": "下館藩"
+},
+"seat_1869": "常陸下館",
+"lord_1869": "石川若狹守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 15182.0,
+"shizoku": 1156.0,
+"troops": 135.0,
+"pension1873": 791.0,
+"debt1876": 101112.811,
+"bond1876": 26781.283
+}
+},
+"yoita": {
+"row": 16,
+"names": {
+"modern": "与板藩",
+"romanized": "Yoita",
+"vol1": "與板藩",
+"vol2": ""
+},
+"seat_1869": "越後與板",
+"lord_1869": "井伊右京亮",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 21032.0,
+"shizoku": null,
+"troops": 178.0,
+"pension1873": 719.0,
+"debt1876": 112098.0,
+"bond1876": 16861.485
+}
+},
+"nakamura": {
+"row": 17,
+"names": {
+"modern": "中村藩",
+"romanized": "Nakamura",
+"vol1": "中村藩",
+"vol2": ""
+},
+"seat_1869": "磐城中村",
+"lord_1869": "相馬因幡守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 63893.0,
+"shizoku": 13453.0,
+"troops": 627.0,
+"pension1873": 3461.0,
+"debt1876": 186592.813,
+"bond1876": 75885.193
+}
+},
+"nakatsu": {
+"row": 18,
+"names": {
+"modern": "中津藩",
+"romanized": "Nakatsu",
+"vol1": "中津藩",
+"vol2": "中津藩"
+},
+"seat_1869": "豊前中津",
+"lord_1869": "奧平美作守",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 98542.0,
+"shizoku": null,
+"troops": 1937.0,
+"pension1873": 5300.0,
+"debt1876": 244368.963,
+"bond1876": 152612.506
+}
+},
+"marugame": {
+"row": 19,
+"names": {
+"modern": "丸亀藩",
+"romanized": "Marugame",
+"vol1": "丸龜藩",
+"vol2": "丸龜藩"
+},
+"seat_1869": "讚岐丸龜",
+"lord_1869": "京極佐渡守",
+"viewer": true,
+"v": {
+"yield": 51512.0,
+"population": 135101.0,
+"shizoku": 1517.0,
+"troops": 1308.0,
+"pension1873": 3312.0,
+"debt1876": 138568.747,
+"bond1876": 111745.608
+}
+},
+"maruoka": {
+"row": 20,
+"names": {
+"modern": "丸岡藩",
+"romanized": "Maruoka",
+"vol1": "九岡藩",
+"vol2": ""
+},
+"seat_1869": "越前丸岡",
+"lord_1869": "有馬遠江守",
+"viewer": true,
+"v": {
+"yield": 50000.0,
+"population": 22900.0,
+"shizoku": 962.0,
+"troops": 282.0,
+"pension1873": 1735.0,
+"debt1876": 154854.997,
+"bond1876": 47422.571
+}
+},
+"tannan": {
+"row": 21,
+"names": {
+"modern": "丹南藩",
+"romanized": "Tannan",
+"vol1": "丹南藩",
+"vol2": "丹南藩"
+},
+"seat_1869": "河內丹南",
+"lord_1869": "髙木主水正",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 7878.0,
+"shizoku": 129.0,
+"troops": 119.0,
+"pension1873": 660.0,
+"debt1876": 36397.54,
+"bond1876": 23730.439
+}
+},
+"kubota": {
+"row": 22,
+"names": {
+"modern": "久保田藩",
+"romanized": "Kubota",
+"vol1": "",
+"vol2": "秋田藩"
+},
+"seat_1869": "羽後久保田",
+"lord_1869": "佐竹宰相",
+"viewer": true,
+"v": {
+"yield": 205800.0,
+"population": 413493.0,
+"shizoku": 15514.0,
+"troops": 3872.0,
+"pension1873": 17940.0,
+"debt1876": 2498938.684,
+"bond1876": 313397.15
+}
+},
+"hisai": {
+"row": 23,
+"names": {
+"modern": "久居藩",
+"romanized": "Hisai",
+"vol1": "",
+"vol2": "久居藩"
+},
+"seat_1869": "伊勢久居",
+"lord_1869": "藤堂佐渡守",
+"viewer": true,
+"v": {
+"yield": 53000.0,
+"population": 38310.0,
+"shizoku": 1399.0,
+"troops": 679.0,
+"pension1873": 2324.0,
+"debt1876": 200028.623,
+"bond1876": 78303.914
+}
+},
+"kurume": {
+"row": 24,
+"names": {
+"modern": "久留米藩",
+"romanized": "Kurume",
+"vol1": "久留米藩",
+"vol2": ""
+},
+"seat_1869": "筑後久留米",
+"lord_1869": "有馬中将",
+"viewer": true,
+"v": {
+"yield": 210000.0,
+"population": 242860.0,
+"shizoku": 5030.0,
+"troops": 7112.0,
+"pension1873": 11819.0,
+"debt1876": 1464860.196,
+"bond1876": 315304.458
+}
+},
+"kururi": {
+"row": 25,
+"names": {
+"modern": "久留里藩",
+"romanized": "Kururi",
+"vol1": "久留里藩",
+"vol2": ""
+},
+"seat_1869": "上總久畱里",
+"lord_1869": "黒田筑後守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 22580.0,
+"shizoku": 1189.0,
+"troops": 130.0,
+"pension1873": 1113.0,
+"debt1876": 50477.217,
+"bond1876": 38344.495
+}
+},
+"kameyama": {
+"row": 26,
+"names": {
+"modern": "亀山藩",
+"romanized": "Kameyama",
+"vol1": "龜山藩",
+"vol2": "亀山藩"
+},
+"seat_1869": "伊勢龜山",
+"lord_1869": "石川日向守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 41924.0,
+"shizoku": 1373.0,
+"troops": 368.0,
+"pension1873": 2445.0,
+"debt1876": 351873.579,
+"bond1876": 79215.214
+}
+},
+"kameda": {
+"row": 28,
+"names": {
+"modern": "亀田藩",
+"romanized": "Kameda",
+"vol1": "龜田藩",
+"vol2": "亀田藩"
+},
+"seat_1869": "羽後龜田",
+"lord_1869": "岩城龜五郎",
+"viewer": true,
+"v": {
+"yield": 18000.0,
+"population": 23894.0,
+"shizoku": 1208.0,
+"troops": 277.0,
+"pension1873": 1220.0,
+"debt1876": 30879.635,
+"bond1876": 24536.03
+}
+},
+"nihonmatsu": {
+"row": 29,
+"names": {
+"modern": "二本松藩",
+"romanized": "Nihonmatsu",
+"vol1": "二本松藩",
+"vol2": "二本松藩"
+},
+"seat_1869": "岩代二本松",
+"lord_1869": "丹羽五郎左衞門",
+"viewer": true,
+"v": {
+"yield": 50000.0,
+"population": 37307.0,
+"shizoku": 2527.0,
+"troops": 60.0,
+"pension1873": 1286.0,
+"debt1876": 92519.7,
+"bond1876": 32124.489
+}
+},
+"hitoyoshi": {
+"row": 30,
+"names": {
+"modern": "人吉藩",
+"romanized": "Hitoyoshi",
+"vol1": "",
+"vol2": "人吉藩"
+},
+"seat_1869": "肥後人吉",
+"lord_1869": "相良遠江守",
+"viewer": true,
+"v": {
+"yield": 22000.0,
+"population": 53577.0,
+"shizoku": 3368.0,
+"troops": 268.0,
+"pension1873": 2509.0,
+"debt1876": 62078.231,
+"bond1876": 65000.0
+}
+},
+"sendai": {
+"row": 33,
+"names": {
+"modern": "仙台藩",
+"romanized": "Sendai",
+"vol1": "",
+"vol2": "仙臺藩"
+},
+"seat_1869": "陸前仙臺",
+"lord_1869": "伊達龜三郎",
+"viewer": true,
+"v": {
+"yield": 280000.0,
+"population": 238893.0,
+"shizoku": 29408.0,
+"troops": 1680.0,
+"pension1873": 6774.0,
+"debt1876": 1117040.316,
+"bond1876": 134341.544
+}
+},
+"iyoyoshida": {
+"row": 34,
+"names": {
+"modern": "伊予吉田藩",
+"romanized": "Iyoyoshida",
+"vol1": "吉田藩",
+"vol2": "吉田藩"
+},
+"seat_1869": "伊豫吉田",
+"lord_1869": "伊達若狹守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 53481.0,
+"shizoku": 1171.0,
+"troops": 300.0,
+"pension1873": 1473.0,
+"debt1876": 31530.467,
+"bond1876": 50625.0
+}
+},
+"iyomatsuyama": {
+"row": 35,
+"names": {
+"modern": "伊予松山藩",
+"romanized": "Iyomatsuyama",
+"vol1": "伊豫松山藩",
+"vol2": "伊豫松山藩"
+},
+"seat_1869": "伊豫松山",
+"lord_1869": "久松少将",
+"viewer": true,
+"v": {
+"yield": 150000.0,
+"population": 211882.0,
+"shizoku": 4645.0,
+"troops": 2409.0,
+"pension1873": 11075.0,
+"debt1876": 399176.005,
+"bond1876": 300382.077
+}
+},
+"hakata": {
+"row": 37,
+"names": {
+"modern": "伯太藩",
+"romanized": "Hakata",
+"vol1": "伯太藩",
+"vol2": "伯太藩"
+},
+"seat_1869": "和泉伯太",
+"lord_1869": "渡邊丹後守",
+"viewer": true,
+"v": {
+"yield": 13520.0,
+"population": 10439.0,
+"shizoku": 367.0,
+"troops": 84.0,
+"pension1873": 607.0,
+"debt1876": 47901.684,
+"bond1876": 21824.813
+}
+},
+"saiki": {
+"row": 38,
+"names": {
+"modern": "佐伯藩",
+"romanized": "Saiki",
+"vol1": "",
+"vol2": "佐伯藩"
+},
+"seat_1869": "豊後佐伯",
+"lord_1869": "毛利伊勢守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 65366.0,
+"shizoku": 937.0,
+"troops": null,
+"pension1873": 1222.0,
+"debt1876": 22913.587,
+"bond1876": 37525.46
+}
+},
+"sakura": {
+"row": 39,
+"names": {
+"modern": "佐倉藩",
+"romanized": "Sakura",
+"vol1": "",
+"vol2": "佐倉藩"
+},
+"seat_1869": "下總佐倉",
+"lord_1869": "堀田相摸守",
+"viewer": true,
+"v": {
+"yield": 110000.0,
+"population": 111265.0,
+"shizoku": 3021.0,
+"troops": 636.0,
+"pension1873": 5010.0,
+"debt1876": 114841.948,
+"bond1876": 170903.0
+}
+},
+"sadowara": {
+"row": 40,
+"names": {
+"modern": "佐土原藩",
+"romanized": "Sadowara",
+"vol1": "",
+"vol2": "佐土原藩"
+},
+"seat_1869": "日向佐土原",
+"lord_1869": "島津淡路守",
+"viewer": true,
+"v": {
+"yield": 27070.0,
+"population": null,
+"shizoku": 3778.0,
+"troops": 244.0,
+"pension1873": 1706.0,
+"debt1876": 241276.139,
+"bond1876": 203859.24
+}
+},
+"sanuki": {
+"row": 41,
+"names": {
+"modern": "佐貫藩",
+"romanized": "Sanuki",
+"vol1": "",
+"vol2": "佐貫藩"
+},
+"seat_1869": "上總佐貫",
+"lord_1869": "阿部駿河守",
+"viewer": true,
+"v": {
+"yield": 16000.0,
+"population": null,
+"shizoku": 401.0,
+"troops": 80.0,
+"pension1873": 447.0,
+"debt1876": 20194.262,
+"bond1876": 16499.798
+}
+},
+"saga": {
+"row": 42,
+"names": {
+"modern": "佐賀藩",
+"romanized": "Saga",
+"vol1": "",
+"vol2": "佐嘉藩"
+},
+"seat_1869": "肥前佐賀",
+"lord_1869": "鍋島少将",
+"viewer": true,
+"v": {
+"yield": 357000.0,
+"population": 354450.0,
+"shizoku": 23823.0,
+"troops": 2972.0,
+"pension1873": 20496.0,
+"debt1876": 369328.546,
+"bond1876": 603597.53
+}
+},
+"hachinohe": {
+"row": 44,
+"names": {
+"modern": "八戸藩",
+"romanized": "Hachinohe",
+"vol1": "八戸藩",
+"vol2": "八戸藩"
+},
+"seat_1869": "陸奧八戸",
+"lord_1869": "南部侍從",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 67647.0,
+"shizoku": 2927.0,
+"troops": 577.0,
+"pension1873": 944.0,
+"debt1876": 125492.984,
+"bond1876": 23018.355
+}
+},
+"izushi": {
+"row": 46,
+"names": {
+"modern": "出石藩",
+"romanized": "Izushi",
+"vol1": "出石藩",
+"vol2": "出石藩"
+},
+"seat_1869": "但馬出石",
+"lord_1869": "仙石讚岐守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 32201.0,
+"shizoku": 1501.0,
+"troops": 200.0,
+"pension1873": 1384.0,
+"debt1876": 235116.184,
+"bond1876": 38985.387
+}
+},
+"kariya": {
+"row": 47,
+"names": {
+"modern": "刈谷藩",
+"romanized": "Kariya",
+"vol1": "刈谷藩",
+"vol2": "刈谷藩"
+},
+"seat_1869": "三河刈谷",
+"lord_1869": "土井淡路守",
+"viewer": true,
+"v": {
+"yield": 23000.0,
+"population": 26257.0,
+"shizoku": 901.0,
+"troops": 192.0,
+"pension1873": 709.0,
+"debt1876": 62192.93,
+"bond1876": 26749.191
+}
+},
+"maebashi": {
+"row": 48,
+"names": {
+"modern": "前橋藩",
+"romanized": "Maebashi",
+"vol1": "前橋藩",
+"vol2": ""
+},
+"seat_1869": "上野前橋",
+"lord_1869": "松平大和守",
+"viewer": true,
+"v": {
+"yield": 170000.0,
+"population": 174239.0,
+"shizoku": 4656.0,
+"troops": 1631.0,
+"pension1873": 5445.0,
+"debt1876": 614217.599,
+"bond1876": 203673.276
+}
+},
+"kano": {
+"row": 50,
+"names": {
+"modern": "加納藩",
+"romanized": "Kano",
+"vol1": "加納藩",
+"vol2": "加納藩"
+},
+"seat_1869": "美濃加納",
+"lord_1869": "永井肥前守",
+"viewer": true,
+"v": {
+"yield": 32000.0,
+"population": 27656.0,
+"shizoku": 1488.0,
+"troops": 16.0,
+"pension1873": 1305.0,
+"debt1876": 38169.485,
+"bond1876": 46167.1
+}
+},
+"kaga": {
+"row": 51,
+"names": {
+"modern": "加賀藩",
+"romanized": "Kaga",
+"vol1": "金澤藩",
+"vol2": "金澤藩"
+},
+"seat_1869": "加賀金澤",
+"lord_1869": "前田宰相中将",
+"viewer": true,
+"v": {
+"yield": 1022700.0,
+"population": 997669.0,
+"shizoku": 28683.0,
+"troops": 3138.0,
+"pension1873": 63688.0,
+"debt1876": 1661789.28,
+"bond1876": 1194076.91
+}
+},
+"katsuyama": {
+"row": 52,
+"names": {
+"modern": "勝山藩",
+"romanized": "Katsuyama",
+"vol1": "勝山藩",
+"vol2": "勝山藩"
+},
+"seat_1869": "越前勝山",
+"lord_1869": "小笠原左衛門佐",
+"viewer": true,
+"v": {
+"yield": 22777.0,
+"population": 17169.0,
+"shizoku": 765.0,
+"troops": 171.0,
+"pension1873": 723.0,
+"debt1876": 67017.5,
+"bond1876": 19738.227
+}
+},
+"koga": {
+"row": 55,
+"names": {
+"modern": "古河藩",
+"romanized": "Koga",
+"vol1": "",
+"vol2": "古河藩"
+},
+"seat_1869": "下總古河",
+"lord_1869": "土井大炊頭",
+"viewer": true,
+"v": {
+"yield": 80000.0,
+"population": 74777.0,
+"shizoku": 1349.0,
+"troops": 604.0,
+"pension1873": 2571.0,
+"debt1876": 164296.794,
+"bond1876": 91211.036
+}
+},
+"wakayama": {
+"row": 59,
+"names": {
+"modern": "和歌山藩",
+"romanized": "Wakayama",
+"vol1": "和歌山藩",
+"vol2": "和歌山藩"
+},
+"seat_1869": "紀伊和歌山",
+"lord_1869": "德川中納言",
+"viewer": true,
+"v": {
+"yield": 555000.0,
+"population": 458826.0,
+"shizoku": null,
+"troops": 6176.0,
+"pension1873": 27459.0,
+"debt1876": 1835840.563,
+"bond1876": 706110.0
+}
+},
+"karatsu": {
+"row": 60,
+"names": {
+"modern": "唐津藩",
+"romanized": "Karatsu",
+"vol1": "唐津藩",
+"vol2": "唐津藩"
+},
+"seat_1869": "肥前唐津",
+"lord_1869": "小笠原中務大輔",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 63226.0,
+"shizoku": 998.0,
+"troops": 502.0,
+"pension1873": 2699.0,
+"debt1876": 228711.452,
+"bond1876": 87533.427
+}
+},
+"sonobe": {
+"row": 62,
+"names": {
+"modern": "園部藩",
+"romanized": "Sonobe",
+"vol1": "園部藩",
+"vol2": "園部藩"
+},
+"seat_1869": "丹波園部",
+"lord_1869": "小出伊勢守",
+"viewer": true,
+"v": {
+"yield": 26711.0,
+"population": 34183.0,
+"shizoku": 829.0,
+"troops": 410.0,
+"pension1873": 1353.0,
+"debt1876": 73677.792,
+"bond1876": 40082.217
+}
+},
+"tosa": {
+"row": 63,
+"names": {
+"modern": "土佐藩",
+"romanized": "Tosa",
+"vol1": "高知藩",
+"vol2": "高知藩"
+},
+"seat_1869": "土佐髙知",
+"lord_1869": "山内少将",
+"viewer": true,
+"v": {
+"yield": 242000.0,
+"population": 495936.0,
+"shizoku": 30506.0,
+"troops": 9000.0,
+"pension1873": 19301.0,
+"debt1876": 583376.82,
+"bond1876": 668199.545
+}
+},
+"tsuchiura": {
+"row": 64,
+"names": {
+"modern": "土浦藩",
+"romanized": "Tsuchiura",
+"vol1": "土浦藩",
+"vol2": "土浦藩"
+},
+"seat_1869": "常陸土浦",
+"lord_1869": "土屋相摸守",
+"viewer": true,
+"v": {
+"yield": 95000.0,
+"population": 72277.0,
+"shizoku": 2796.0,
+"troops": 564.0,
+"pension1873": 2838.0,
+"debt1876": 316069.547,
+"bond1876": 93883.238
+}
+},
+"mibu": {
+"row": 66,
+"names": {
+"modern": "壬生藩",
+"romanized": "Mibu",
+"vol1": "",
+"vol2": "壬生藩"
+},
+"seat_1869": "下野壬生",
+"lord_1869": "鳥居丹波守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 18213.0,
+"shizoku": 827.0,
+"troops": 360.0,
+"pension1873": 1017.0,
+"debt1876": 57662.232,
+"bond1876": 35930.664
+}
+},
+"ogaki": {
+"row": 69,
+"names": {
+"modern": "大垣藩",
+"romanized": "Ogaki",
+"vol1": "大垣藩",
+"vol2": "大垣藩"
+},
+"seat_1869": "美濃大垣",
+"lord_1869": "戸田釆女正",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 78667.0,
+"shizoku": 3115.0,
+"troops": 744.0,
+"pension1873": 5032.0,
+"debt1876": 482681.308,
+"bond1876": 229219.284
+}
+},
+"otaki": {
+"row": 70,
+"names": {
+"modern": "大多喜藩",
+"romanized": "Otaki",
+"vol1": "大多喜藩",
+"vol2": "大多喜藩"
+},
+"seat_1869": "上總大田喜",
+"lord_1869": "大河内豊前守",
+"viewer": true,
+"v": {
+"yield": 27294.0,
+"population": 21481.0,
+"shizoku": 698.0,
+"troops": 48.0,
+"pension1873": 728.0,
+"debt1876": 80214.194,
+"bond1876": 25976.417
+}
+},
+"omura": {
+"row": 72,
+"names": {
+"modern": "大村藩",
+"romanized": "Omura",
+"vol1": "大村藩",
+"vol2": "大邨藩"
+},
+"seat_1869": "肥前大村",
+"lord_1869": "大村丹後守",
+"viewer": true,
+"v": {
+"yield": 27977.0,
+"population": 120539.0,
+"shizoku": 9371.0,
+"troops": 1212.0,
+"pension1873": 2306.0,
+"debt1876": 48418.613,
+"bond1876": 275000.0
+}
+},
+"ozu": {
+"row": 73,
+"names": {
+"modern": "大洲藩",
+"romanized": "Ozu",
+"vol1": "大洲藩",
+"vol2": "大洲藩"
+},
+"seat_1869": "伊豫大洲",
+"lord_1869": "加藤遠江守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 93603.0,
+"shizoku": 1130.0,
+"troops": 730.0,
+"pension1873": 3048.0,
+"debt1876": 157803.562,
+"bond1876": 98246.72
+}
+},
+"omizo": {
+"row": 74,
+"names": {
+"modern": "大溝藩",
+"romanized": "Omizo",
+"vol1": "大溝藩",
+"vol2": "大溝藩"
+},
+"seat_1869": "近江大溝",
+"lord_1869": "分部若狹守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 11433.0,
+"shizoku": 537.0,
+"troops": 100.0,
+"pension1873": 673.0,
+"debt1876": 78951.33,
+"bond1876": 29471.257
+}
+},
+"otawara": {
+"row": 75,
+"names": {
+"modern": "大田原藩",
+"romanized": "Otawara",
+"vol1": "大田原藩",
+"vol2": "大田原藩"
+},
+"seat_1869": "下野大田原",
+"lord_1869": "大田原飛彈守",
+"viewer": true,
+"v": {
+"yield": 11400.0,
+"population": 12535.0,
+"shizoku": 608.0,
+"troops": null,
+"pension1873": 253.0,
+"debt1876": 41318.165,
+"bond1876": 8953.373
+}
+},
+"daishoji": {
+"row": 76,
+"names": {
+"modern": "大聖寺藩",
+"romanized": "Daishoji",
+"vol1": "大聖寺藩",
+"vol2": "大聖寺藩"
+},
+"seat_1869": "加賀大聖寺",
+"lord_1869": "前田侍從",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 48736.0,
+"shizoku": 2037.0,
+"troops": 766.0,
+"pension1873": 2873.0,
+"debt1876": 332547.811,
+"bond1876": 52944.92
+}
+},
+"ono-77": {
+"row": 77,
+"names": {
+"modern": "大野藩",
+"romanized": "Ono",
+"vol1": "大野藩",
+"vol2": "大野藩"
+},
+"seat_1869": "越前大野",
+"lord_1869": "土井能登守",
+"viewer": true,
+"v": {
+"yield": 40000.0,
+"population": 31031.0,
+"shizoku": 1343.0,
+"troops": 192.0,
+"pension1873": 1263.0,
+"debt1876": 76481.25,
+"bond1876": 48635.762
+}
+},
+"himeji": {
+"row": 79,
+"names": {
+"modern": "姫路藩",
+"romanized": "Himeji",
+"vol1": "",
+"vol2": "姫路藩"
+},
+"seat_1869": "播磨姫路",
+"lord_1869": "酒井侍從",
+"viewer": true,
+"v": {
+"yield": 150000.0,
+"population": 222661.0,
+"shizoku": 4030.0,
+"troops": 1220.0,
+"pension1873": 8321.0,
+"debt1876": 707364.087,
+"bond1876": 242971.247
+}
+},
+"uwajima": {
+"row": 80,
+"names": {
+"modern": "宇和島藩",
+"romanized": "Uwajima",
+"vol1": "宇和島藩",
+"vol2": ""
+},
+"seat_1869": "伊豫宇和島",
+"lord_1869": "伊達侍從",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 169512.0,
+"shizoku": 2646.0,
+"troops": 924.0,
+"pension1873": 5242.0,
+"debt1876": 143321.873,
+"bond1876": 165267.813
+}
+},
+"udo": {
+"row": 81,
+"names": {
+"modern": "宇土藩",
+"romanized": "Udo",
+"vol1": "宇土藩",
+"vol2": ""
+},
+"seat_1869": "",
+"lord_1869": "",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": null,
+"shizoku": null,
+"troops": 334.0,
+"pension1873": 1299.0,
+"debt1876": null,
+"bond1876": 41975.472
+}
+},
+"utsunomiya": {
+"row": 82,
+"names": {
+"modern": "宇都宮藩",
+"romanized": "Utsunomiya",
+"vol1": "宇都宮藩",
+"vol2": ""
+},
+"seat_1869": "下野宇都宮",
+"lord_1869": "戸田土佐守",
+"viewer": true,
+"v": {
+"yield": 70850.0,
+"population": 59908.0,
+"shizoku": 2913.0,
+"troops": 445.0,
+"pension1873": 1883.0,
+"debt1876": 601358.375,
+"bond1876": 80901.275
+}
+},
+"annaka": {
+"row": 84,
+"names": {
+"modern": "安中藩",
+"romanized": "Annaka",
+"vol1": "",
+"vol2": "安中藩"
+},
+"seat_1869": "上野安中",
+"lord_1869": "板倉主計頭",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 27034.0,
+"shizoku": 709.0,
+"troops": null,
+"pension1873": 768.0,
+"debt1876": 46760.322,
+"bond1876": 34712.362
+}
+},
+"miyazu": {
+"row": 88,
+"names": {
+"modern": "宮津藩",
+"romanized": "Miyazu",
+"vol1": "",
+"vol2": "宮津藩"
+},
+"seat_1869": "丹後宮津",
+"lord_1869": "本莊伯耆守",
+"viewer": true,
+"v": {
+"yield": 70000.0,
+"population": 65696.0,
+"shizoku": 2298.0,
+"troops": 688.0,
+"pension1873": 2716.0,
+"debt1876": 452383.722,
+"bond1876": 69448.366
+}
+},
+"toyama": {
+"row": 89,
+"names": {
+"modern": "富山藩",
+"romanized": "Toyama",
+"vol1": "富山藩",
+"vol2": "富山藩"
+},
+"seat_1869": "越中冨山",
+"lord_1869": "前田淡路守",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 133415.0,
+"shizoku": 7257.0,
+"troops": null,
+"pension1873": 6601.0,
+"debt1876": 586502.362,
+"bond1876": 156859.056
+}
+},
+"tsushimafuchu": {
+"row": 90,
+"names": {
+"modern": "対馬府中藩",
+"romanized": "Tsushimafuchu",
+"vol1": "嚴原藩",
+"vol2": "厳原藩"
+},
+"seat_1869": "對馬嚴原",
+"lord_1869": "宗少将",
+"viewer": true,
+"v": {
+"yield": 52174.0,
+"population": 66624.0,
+"shizoku": 10960.0,
+"troops": 470.0,
+"pension1873": 3541.0,
+"debt1876": 681310.585,
+"bond1876": 126698.088
+}
+},
+"ogi": {
+"row": 92,
+"names": {
+"modern": "小城藩",
+"romanized": "Ogi",
+"vol1": "小城藩",
+"vol2": "小城藩"
+},
+"seat_1869": "肥前小城",
+"lord_1869": "鍋島紀伊守",
+"viewer": true,
+"v": {
+"yield": 73252.0,
+"population": 33332.0,
+"shizoku": 1632.0,
+"troops": 508.0,
+"pension1873": 2625.0,
+"debt1876": 102576.909,
+"bond1876": 81434.054
+}
+},
+"obata": {
+"row": 93,
+"names": {
+"modern": "小幡藩",
+"romanized": "Obata",
+"vol1": "小幡藩",
+"vol2": "小幡藩"
+},
+"seat_1869": "上野小幡",
+"lord_1869": "松平攝津守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 13257.0,
+"shizoku": 639.0,
+"troops": 100.0,
+"pension1873": 417.0,
+"debt1876": 113191.093,
+"bond1876": 18847.724
+}
+},
+"komatsu": {
+"row": 94,
+"names": {
+"modern": "小松藩",
+"romanized": "Komatsu",
+"vol1": "",
+"vol2": "小松藩"
+},
+"seat_1869": "伊豫小松",
+"lord_1869": "一柳因幡守",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 14018.0,
+"shizoku": 423.0,
+"troops": null,
+"pension1873": 483.0,
+"debt1876": 20004.754,
+"bond1876": 17863.89
+}
+},
+"koizumi": {
+"row": 95,
+"names": {
+"modern": "小泉藩",
+"romanized": "Koizumi",
+"vol1": "小泉藩",
+"vol2": "小泉藩"
+},
+"seat_1869": "和泉小泉",
+"lord_1869": "片桐主膳正",
+"viewer": true,
+"v": {
+"yield": 11100.0,
+"population": 9223.0,
+"shizoku": 680.0,
+"troops": 101.0,
+"pension1873": 559.0,
+"debt1876": 37570.998,
+"bond1876": 19429.616
+}
+},
+"obama": {
+"row": 96,
+"names": {
+"modern": "小浜藩",
+"romanized": "Obama",
+"vol1": "小濱藩",
+"vol2": "小濱藩"
+},
+"seat_1869": "若狹小濱",
+"lord_1869": "酒井前少将",
+"viewer": true,
+"v": {
+"yield": 103558.0,
+"population": 105957.0,
+"shizoku": 4237.0,
+"troops": 437.0,
+"pension1873": 5573.0,
+"debt1876": 442709.616,
+"bond1876": 144556.306
+}
+},
+"odawara": {
+"row": 97,
+"names": {
+"modern": "小田原藩",
+"romanized": "Odawara",
+"vol1": "小田原藩",
+"vol2": "小田原藩"
+},
+"seat_1869": "相摸小田原",
+"lord_1869": "大久保相摸守",
+"viewer": true,
+"v": {
+"yield": 75000.0,
+"population": 84257.0,
+"shizoku": 2891.0,
+"troops": 498.0,
+"pension1873": 2341.0,
+"debt1876": 261681.346,
+"bond1876": 83706.272
+}
+},
+"komoro": {
+"row": 99,
+"names": {
+"modern": "小諸藩",
+"romanized": "Komoro",
+"vol1": "",
+"vol2": ""
+},
+"seat_1869": "",
+"lord_1869": "",
+"viewer": true,
+"v": {
+"yield": 15000.0,
+"population": 31910.0,
+"shizoku": 681.0,
+"troops": 188.0,
+"pension1873": 1002.0,
+"debt1876": 49759.528,
+"bond1876": 33714.182
+}
+},
+"ono-100": {
+"row": 100,
+"names": {
+"modern": "小野藩",
+"romanized": "Ono",
+"vol1": "小野藩",
+"vol2": "小野藩"
+},
+"seat_1869": "播磨小野",
+"lord_1869": "一柳對馬守",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 7395.0,
+"shizoku": 386.0,
+"troops": 102.0,
+"pension1873": 528.0,
+"debt1876": 26875.0,
+"bond1876": 19439.425
+}
+},
+"amagasaki": {
+"row": 101,
+"names": {
+"modern": "尼崎藩",
+"romanized": "Amagasaki",
+"vol1": "",
+"vol2": "尼崎藩"
+},
+"seat_1869": "攝津尼﨑",
+"lord_1869": "櫻井遠江守",
+"viewer": true,
+"v": {
+"yield": 40000.0,
+"population": 49403.0,
+"shizoku": 1742.0,
+"troops": null,
+"pension1873": 2767.0,
+"debt1876": 302427.018,
+"bond1876": 90653.934
+}
+},
+"owari": {
+"row": 102,
+"names": {
+"modern": "尾張藩",
+"romanized": "Owari",
+"vol1": "名古屋藩",
+"vol2": "名古屋藩"
+},
+"seat_1869": "尾張名古屋",
+"lord_1869": "德川三位中将",
+"viewer": true,
+"v": {
+"yield": 619500.0,
+"population": 724569.0,
+"shizoku": 15644.0,
+"troops": 7200.0,
+"pension1873": 26907.0,
+"debt1876": 3868199.07,
+"bond1876": 738326.085
+}
+},
+"yamaga": {
+"row": 105,
+"names": {
+"modern": "山家藩",
+"romanized": "Yamaga",
+"vol1": "山家藩",
+"vol2": "山家藩"
+},
+"seat_1869": "丹波山家",
+"lord_1869": "谷大膳亮",
+"viewer": true,
+"v": {
+"yield": 10082.0,
+"population": null,
+"shizoku": 343.0,
+"troops": null,
+"pension1873": 439.0,
+"debt1876": 41837.399,
+"bond1876": 13785.435
+}
+},
+"okayama": {
+"row": 107,
+"names": {
+"modern": "岡山藩",
+"romanized": "Okayama",
+"vol1": "岡山藩",
+"vol2": "岡山藩"
+},
+"seat_1869": "備前岡山",
+"lord_1869": "池田少将",
+"viewer": true,
+"v": {
+"yield": 315200.0,
+"population": 328341.0,
+"shizoku": 9738.0,
+"troops": 7862.0,
+"pension1873": 18324.0,
+"debt1876": 1180561.34,
+"bond1876": 490052.84
+}
+},
+"okazaki": {
+"row": 108,
+"names": {
+"modern": "岡崎藩",
+"romanized": "Okazaki",
+"vol1": "岡崎藩",
+"vol2": "岡崎藩"
+},
+"seat_1869": "三河岡﨑",
+"lord_1869": "本多中務大輔",
+"viewer": true,
+"v": {
+"yield": 50000.0,
+"population": 52814.0,
+"shizoku": 1546.0,
+"troops": 518.0,
+"pension1873": 2135.0,
+"debt1876": 466458.513,
+"bond1876": 72216.703
+}
+},
+"oka": {
+"row": 110,
+"names": {
+"modern": "岡藩",
+"romanized": "Oka",
+"vol1": "岡藩",
+"vol2": "岡藩"
+},
+"seat_1869": "豊後岡",
+"lord_1869": "中川侍從",
+"viewer": true,
+"v": {
+"yield": 70440.0,
+"population": 77574.0,
+"shizoku": 2295.0,
+"troops": 622.0,
+"pension1873": 5240.0,
+"debt1876": 205481.875,
+"bond1876": 143670.65
+}
+},
+"iwamura": {
+"row": 114,
+"names": {
+"modern": "岩村藩",
+"romanized": "Iwamura",
+"vol1": "",
+"vol2": "岩邨藩"
+},
+"seat_1869": "美濃岩村",
+"lord_1869": "松平能登守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 31141.0,
+"shizoku": null,
+"troops": 180.0,
+"pension1873": 1327.0,
+"debt1876": 71866.835,
+"bond1876": 46945.395
+}
+},
+"iwatsuki": {
+"row": 115,
+"names": {
+"modern": "岩槻藩",
+"romanized": "Iwatsuki",
+"vol1": "岩槻藩",
+"vol2": "岩槻藩"
+},
+"seat_1869": "武藏岩槻",
+"lord_1869": "大岡主膳正",
+"viewer": true,
+"v": {
+"yield": 23000.0,
+"population": 38404.0,
+"shizoku": 994.0,
+"troops": 268.0,
+"pension1873": 888.0,
+"debt1876": 63620.212,
+"bond1876": 36878.905
+}
+},
+"kishiwada": {
+"row": 116,
+"names": {
+"modern": "岸和田藩",
+"romanized": "Kishiwada",
+"vol1": "",
+"vol2": "岸和田藩"
+},
+"seat_1869": "和泉岸和田",
+"lord_1869": "岡部美濃守",
+"viewer": true,
+"v": {
+"yield": 53000.0,
+"population": null,
+"shizoku": 2212.0,
+"troops": 584.0,
+"pension1873": 3409.0,
+"debt1876": 196460.042,
+"bond1876": 109891.535
+}
+},
+"mineyama": {
+"row": 117,
+"names": {
+"modern": "峰山藩",
+"romanized": "Mineyama",
+"vol1": "",
+"vol2": "峯山藩"
+},
+"seat_1869": "丹後峯山",
+"lord_1869": "京極備中守",
+"viewer": true,
+"v": {
+"yield": 11144.0,
+"population": 9337.0,
+"shizoku": 250.0,
+"troops": null,
+"pension1873": 603.0,
+"debt1876": 202043.087,
+"bond1876": 17790.885
+}
+},
+"shimabara": {
+"row": 119,
+"names": {
+"modern": "島原藩",
+"romanized": "Shimabara",
+"vol1": "",
+"vol2": "島原藩"
+},
+"seat_1869": "肥前島原",
+"lord_1869": "松平主殿頭",
+"viewer": true,
+"v": {
+"yield": 70000.0,
+"population": 165615.0,
+"shizoku": 2220.0,
+"troops": 336.0,
+"pension1873": 4512.0,
+"debt1876": 210443.607,
+"bond1876": 139698.288
+}
+},
+"kawagoe": {
+"row": 120,
+"names": {
+"modern": "川越藩",
+"romanized": "Kawagoe",
+"vol1": "川越藩",
+"vol2": "川越藩"
+},
+"seat_1869": "武藏河越",
+"lord_1869": "松井周防守",
+"viewer": true,
+"v": {
+"yield": 80400.0,
+"population": 57623.0,
+"shizoku": 2447.0,
+"troops": 807.0,
+"pension1873": 2166.0,
+"debt1876": 588848.646,
+"bond1876": 86656.388
+}
+},
+"hirado": {
+"row": 122,
+"names": {
+"modern": "平戸藩",
+"romanized": "Hirado",
+"vol1": "",
+"vol2": "平戸藩"
+},
+"seat_1869": "肥前平戸",
+"lord_1869": "松浦肥前守",
+"viewer": true,
+"v": {
+"yield": 61700.0,
+"population": 148507.0,
+"shizoku": 2838.0,
+"troops": 1052.0,
+"pension1873": 5252.0,
+"debt1876": 177255.636,
+"bond1876": 165496.669
+}
+},
+"hiroshima": {
+"row": 123,
+"names": {
+"modern": "広島藩",
+"romanized": "Hiroshima",
+"vol1": "",
+"vol2": "廣島藩"
+},
+"seat_1869": "安藝廣島",
+"lord_1869": "淺野中納言",
+"viewer": true,
+"v": {
+"yield": 426000.0,
+"population": 914157.0,
+"shizoku": 9536.0,
+"troops": 6000.0,
+"pension1873": 25837.0,
+"debt1876": 1672192.783,
+"bond1876": 635432.6
+}
+},
+"shonai": {
+"row": 125,
+"names": {
+"modern": "庄内藩",
+"romanized": "Shonai",
+"vol1": "大泉藩",
+"vol2": "大泉藩"
+},
+"seat_1869": "",
+"lord_1869": "",
+"viewer": true,
+"v": {
+"yield": 120000.0,
+"population": 79934.0,
+"shizoku": 5392.0,
+"troops": null,
+"pension1873": 6938.0,
+"debt1876": 599461.276,
+"bond1876": 126078.206
+}
+},
+"funai": {
+"row": 126,
+"names": {
+"modern": "府内藩",
+"romanized": "Funai",
+"vol1": "府内藩",
+"vol2": "府内藩"
+},
+"seat_1869": "豊後府內",
+"lord_1869": "大給左衛門尉",
+"viewer": true,
+"v": {
+"yield": 21200.0,
+"population": 33323.0,
+"shizoku": 1265.0,
+"troops": 366.0,
+"pension1873": 1416.0,
+"debt1876": 99319.901,
+"bond1876": 43482.852
+}
+},
+"niwase": {
+"row": 127,
+"names": {
+"modern": "庭瀬藩",
+"romanized": "Niwase",
+"vol1": "庭瀬藩",
+"vol2": "庭瀬藩"
+},
+"seat_1869": "備中庭瀨",
+"lord_1869": "板倉攝津守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 20381.0,
+"shizoku": 502.0,
+"troops": 120.0,
+"pension1873": 1047.0,
+"debt1876": 122702.85,
+"bond1876": 35000.0
+}
+},
+"hirosaki": {
+"row": 129,
+"names": {
+"modern": "弘前藩",
+"romanized": "Hirosaki",
+"vol1": "",
+"vol2": "弘前藩"
+},
+"seat_1869": "陸奥弘前",
+"lord_1869": "津軽少将",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 278842.0,
+"shizoku": 12469.0,
+"troops": 3506.0,
+"pension1873": 14135.0,
+"debt1876": 771208.134,
+"bond1876": 249017.452
+}
+},
+"hikone": {
+"row": 130,
+"names": {
+"modern": "彦根藩",
+"romanized": "Hikone",
+"vol1": "",
+"vol2": "彦根藩"
+},
+"seat_1869": "近江彦根",
+"lord_1869": "井伊中将",
+"viewer": true,
+"v": {
+"yield": 250000.0,
+"population": 177518.0,
+"shizoku": 6608.0,
+"troops": 2090.0,
+"pension1873": 9403.0,
+"debt1876": 1416188.819,
+"bond1876": 315000.0
+}
+},
+"tokushima": {
+"row": 132,
+"names": {
+"modern": "徳島藩",
+"romanized": "Tokushima",
+"vol1": "徳島藩",
+"vol2": "徳島藩"
+},
+"seat_1869": "阿波德島",
+"lord_1869": "蜂須賀中納言",
+"viewer": true,
+"v": {
+"yield": 257900.0,
+"population": 714022.0,
+"shizoku": null,
+"troops": 4198.0,
+"pension1873": 20148.0,
+"debt1876": null,
+"bond1876": 508951.76
+}
+},
+"oshi": {
+"row": 133,
+"names": {
+"modern": "忍藩",
+"romanized": "Oshi",
+"vol1": "忍藩",
+"vol2": "忍藩"
+},
+"seat_1869": "",
+"lord_1869": "",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 113070.0,
+"shizoku": 2351.0,
+"troops": 560.0,
+"pension1873": 4209.0,
+"debt1876": 669138.918,
+"bond1876": 156072.35
+}
+},
+"shinjo": {
+"row": 140,
+"names": {
+"modern": "新庄藩",
+"romanized": "Shinjo",
+"vol1": "",
+"vol2": "新庄藩"
+},
+"seat_1869": "羽前新莊",
+"lord_1869": "戸澤中務大輔",
+"viewer": true,
+"v": {
+"yield": 68200.0,
+"population": null,
+"shizoku": 2701.0,
+"troops": 656.0,
+"pension1873": 2607.0,
+"debt1876": 166597.063,
+"bond1876": 70380.557
+}
+},
+"shibata": {
+"row": 141,
+"names": {
+"modern": "新発田藩",
+"romanized": "Shibata",
+"vol1": "",
+"vol2": "新発田藩"
+},
+"seat_1869": "越後新發田",
+"lord_1869": "溝口伯耆守",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 178986.0,
+"shizoku": 4783.0,
+"troops": 1640.0,
+"pension1873": 7092.0,
+"debt1876": 782318.103,
+"bond1876": 138151.275
+}
+},
+"hiji": {
+"row": 144,
+"names": {
+"modern": "日出藩",
+"romanized": "Hiji",
+"vol1": "",
+"vol2": "日出藩"
+},
+"seat_1869": "豊後日出",
+"lord_1869": "木下大和守",
+"viewer": true,
+"v": {
+"yield": 25000.0,
+"population": 20925.0,
+"shizoku": 946.0,
+"troops": null,
+"pension1873": 1028.0,
+"debt1876": 56186.279,
+"bond1876": 32695.492
+}
+},
+"akashi": {
+"row": 145,
+"names": {
+"modern": "明石藩",
+"romanized": "Akashi",
+"vol1": "",
+"vol2": "明石藩"
+},
+"seat_1869": "播磨明石",
+"lord_1869": "松平左兵衞督",
+"viewer": true,
+"v": {
+"yield": 80000.0,
+"population": null,
+"shizoku": 1805.0,
+"troops": 1236.0,
+"pension1873": 4347.0,
+"debt1876": 930742.794,
+"bond1876": 137968.888
+}
+},
+"honjo": {
+"row": 148,
+"names": {
+"modern": "本荘藩",
+"romanized": "Honjo",
+"vol1": "本庄藩",
+"vol2": "本荘藩"
+},
+"seat_1869": "羽後本莊",
+"lord_1869": "六郷兵庫頭",
+"viewer": true,
+"v": {
+"yield": 20021.0,
+"population": 26241.0,
+"shizoku": 1402.0,
+"troops": 432.0,
+"pension1873": 1327.0,
+"debt1876": 92402.683,
+"bond1876": 59913.722
+}
+},
+"murakami": {
+"row": 149,
+"names": {
+"modern": "村上藩",
+"romanized": "Murakami",
+"vol1": "村上藩",
+"vol2": ""
+},
+"seat_1869": "越後村上",
+"lord_1869": "内藤豊前守",
+"viewer": true,
+"v": {
+"yield": 50090.0,
+"population": 80034.0,
+"shizoku": 1838.0,
+"troops": 340.0,
+"pension1873": 2948.0,
+"debt1876": 308882.973,
+"bond1876": 62020.802
+}
+},
+"muramatsu": {
+"row": 151,
+"names": {
+"modern": "村松藩",
+"romanized": "Muramatsu",
+"vol1": "村松藩",
+"vol2": ""
+},
+"seat_1869": "越後村松",
+"lord_1869": "堀貞次郎",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": null,
+"shizoku": 1785.0,
+"troops": 1102.0,
+"pension1873": 2069.0,
+"debt1876": 168918.04,
+"bond1876": 45140.326
+}
+},
+"kitsuki": {
+"row": 152,
+"names": {
+"modern": "杵築藩",
+"romanized": "Kitsuki",
+"vol1": "",
+"vol2": "杵築藩"
+},
+"seat_1869": "豊後杵築",
+"lord_1869": "松平河內守",
+"viewer": true,
+"v": {
+"yield": 32000.0,
+"population": 51535.0,
+"shizoku": 1980.0,
+"troops": 426.0,
+"pension1873": 2104.0,
+"debt1876": 86906.707,
+"bond1876": 62326.615
+}
+},
+"matsushiro": {
+"row": 153,
+"names": {
+"modern": "松代藩",
+"romanized": "Matsushiro",
+"vol1": "松代藩",
+"vol2": ""
+},
+"seat_1869": "信濃松代",
+"lord_1869": "真田信濃守",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 148669.0,
+"shizoku": 2145.0,
+"troops": 910.0,
+"pension1873": 3715.0,
+"debt1876": 978136.075,
+"bond1876": 181219.818
+}
+},
+"matsumoto": {
+"row": 157,
+"names": {
+"modern": "松本藩",
+"romanized": "Matsumoto",
+"vol1": "松本藩",
+"vol2": ""
+},
+"seat_1869": "信濃松本",
+"lord_1869": "戸田丹波守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 122472.0,
+"shizoku": 2309.0,
+"troops": 989.0,
+"pension1873": 3685.0,
+"debt1876": 270465.811,
+"bond1876": 122104.756
+}
+},
+"matsue": {
+"row": 158,
+"names": {
+"modern": "松江藩",
+"romanized": "Matsue",
+"vol1": "松江藩",
+"vol2": ""
+},
+"seat_1869": "出雲松江",
+"lord_1869": "松平少将",
+"viewer": true,
+"v": {
+"yield": 186000.0,
+"population": 295521.0,
+"shizoku": 9924.0,
+"troops": 1850.0,
+"pension1873": 14534.0,
+"debt1876": 341465.206,
+"bond1876": 315000.0
+}
+},
+"hayashida": {
+"row": 159,
+"names": {
+"modern": "林田藩",
+"romanized": "Hayashida",
+"vol1": "林田藩",
+"vol2": "林田藩"
+},
+"seat_1869": "播磨林田",
+"lord_1869": "建部內匠頭",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 11795.0,
+"shizoku": 497.0,
+"troops": 200.0,
+"pension1873": 642.0,
+"debt1876": 29784.89,
+"bond1876": 23636.573
+}
+},
+"yanagawa": {
+"row": 162,
+"names": {
+"modern": "柳河藩",
+"romanized": "Yanagawa",
+"vol1": "柳河藩",
+"vol2": ""
+},
+"seat_1869": "筑後柳河",
+"lord_1869": "立花少将",
+"viewer": true,
+"v": {
+"yield": 119600.0,
+"population": 127323.0,
+"shizoku": 4979.0,
+"troops": 500.0,
+"pension1873": 7015.0,
+"debt1876": 679893.987,
+"bond1876": 183674.058
+}
+},
+"kuwana": {
+"row": 164,
+"names": {
+"modern": "桑名藩",
+"romanized": "Kuwana",
+"vol1": "桑名藩",
+"vol2": ""
+},
+"seat_1869": "",
+"lord_1869": "",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 64848.0,
+"shizoku": null,
+"troops": 748.0,
+"pension1873": 2345.0,
+"debt1876": 646290.248,
+"bond1876": 75975.328
+}
+},
+"tanagura": {
+"row": 166,
+"names": {
+"modern": "棚倉藩",
+"romanized": "Tanagura",
+"vol1": "棚倉藩",
+"vol2": "棚倉藩"
+},
+"seat_1869": "磐城棚倉",
+"lord_1869": "阿部基之助",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 26756.0,
+"shizoku": 3145.0,
+"troops": 500.0,
+"pension1873": 1014.0,
+"debt1876": 344597.1,
+"bond1876": 24798.081
+}
+},
+"mori-167": {
+"row": 167,
+"names": {
+"modern": "森藩",
+"romanized": "Mori",
+"vol1": "",
+"vol2": "森藩"
+},
+"seat_1869": "豐後森",
+"lord_1869": "久留島伊豫守",
+"viewer": true,
+"v": {
+"yield": 12500.0,
+"population": 14244.0,
+"shizoku": 720.0,
+"troops": 164.0,
+"pension1873": 610.0,
+"debt1876": 41860.931,
+"bond1876": 19401.022
+}
+},
+"mito": {
+"row": 172,
+"names": {
+"modern": "水戸藩",
+"romanized": "Mito",
+"vol1": "",
+"vol2": "水戸藩"
+},
+"seat_1869": "常陸水戸",
+"lord_1869": "德川少将",
+"viewer": true,
+"v": {
+"yield": 350000.0,
+"population": 254877.0,
+"shizoku": null,
+"troops": 3815.0,
+"pension1873": 5773.0,
+"debt1876": 659911.48,
+"bond1876": 186276.96
+}
+},
+"numata": {
+"row": 173,
+"names": {
+"modern": "沼田藩",
+"romanized": "Numata",
+"vol1": "沼田藩",
+"vol2": "沼田藩"
+},
+"seat_1869": "上野沼田",
+"lord_1869": "土岐隼人正",
+"viewer": true,
+"v": {
+"yield": 35000.0,
+"population": 42499.0,
+"shizoku": 1167.0,
+"troops": 251.0,
+"pension1873": 1511.0,
+"debt1876": 443182.039,
+"bond1876": 63584.777
+}
+},
+"tsuwano": {
+"row": 175,
+"names": {
+"modern": "津和野藩",
+"romanized": "Tsuwano",
+"vol1": "津和野藩",
+"vol2": "津和野藩"
+},
+"seat_1869": "石見津和野",
+"lord_1869": "龜井中将",
+"viewer": true,
+"v": {
+"yield": 43000.0,
+"population": 68679.0,
+"shizoku": 967.0,
+"troops": 360.0,
+"pension1873": 3015.0,
+"debt1876": 116925.402,
+"bond1876": 120726.899
+}
+},
+"tsuyama": {
+"row": 176,
+"names": {
+"modern": "津山藩",
+"romanized": "Tsuyama",
+"vol1": "津山藩",
+"vol2": "津山藩"
+},
+"seat_1869": "美作津山",
+"lord_1869": "松平中将",
+"viewer": true,
+"v": {
+"yield": 100000.0,
+"population": 8111.0,
+"shizoku": 1666.0,
+"troops": 704.0,
+"pension1873": 4312.0,
+"debt1876": 128998.853,
+"bond1876": 120590.75
+}
+},
+"tsu": {
+"row": 177,
+"names": {
+"modern": "津藩",
+"romanized": "Tsu",
+"vol1": "津藩",
+"vol2": "津藩"
+},
+"seat_1869": "伊勢津",
+"lord_1869": "藤堂中将",
+"viewer": true,
+"v": {
+"yield": 323950.0,
+"population": 247682.0,
+"shizoku": 7917.0,
+"troops": 3113.0,
+"pension1873": 12427.0,
+"debt1876": 2385409.107,
+"bond1876": 416788.905
+}
+},
+"yodo": {
+"row": 179,
+"names": {
+"modern": "淀藩",
+"romanized": "Yodo",
+"vol1": "淀藩",
+"vol2": "淀藩"
+},
+"seat_1869": "山城淀",
+"lord_1869": "稲葉侍從",
+"viewer": true,
+"v": {
+"yield": 102000.0,
+"population": null,
+"shizoku": null,
+"troops": null,
+"pension1873": 4378.0,
+"debt1876": 773733.437,
+"bond1876": 132270.6
+}
+},
+"karasuyama": {
+"row": 183,
+"names": {
+"modern": "烏山藩",
+"romanized": "Karasuyama",
+"vol1": "烏山藩",
+"vol2": "烏山藩"
+},
+"seat_1869": "下野烏山",
+"lord_1869": "大久保佐渡守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 27209.0,
+"shizoku": 755.0,
+"troops": 122.0,
+"pension1873": 753.0,
+"debt1876": 74592.967,
+"bond1876": 25759.526
+}
+},
+"kumamoto": {
+"row": 184,
+"names": {
+"modern": "熊本藩",
+"romanized": "Kumamoto",
+"vol1": "熊本藩",
+"vol2": ""
+},
+"seat_1869": "肥後熊本",
+"lord_1869": "細川中将",
+"viewer": true,
+"v": {
+"yield": 540000.0,
+"population": 719990.0,
+"shizoku": 16050.0,
+"troops": 2016.0,
+"pension1873": 32968.0,
+"debt1876": 307152.0,
+"bond1876": 780280.03
+}
+},
+"ushiku": {
+"row": 185,
+"names": {
+"modern": "牛久藩",
+"romanized": "Ushiku",
+"vol1": "牛久藩",
+"vol2": ""
+},
+"seat_1869": "常陸牛久",
+"lord_1869": "山口周防守",
+"viewer": true,
+"v": {
+"yield": 10017.0,
+"population": 8604.0,
+"shizoku": null,
+"troops": 102.0,
+"pension1873": 370.0,
+"debt1876": 19755.852,
+"bond1876": 14122.95
+}
+},
+"sayama": {
+"row": 187,
+"names": {
+"modern": "狭山藩",
+"romanized": "Sayama",
+"vol1": "",
+"vol2": "狭山藩"
+},
+"seat_1869": "河内狹山",
+"lord_1869": "北條相摸守",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": null,
+"shizoku": null,
+"troops": null,
+"pension1873": 547.0,
+"debt1876": 39487.394,
+"bond1876": 23953.609
+}
+},
+"oyumi": {
+"row": 189,
+"names": {
+"modern": "生実藩",
+"romanized": "Oyumi",
+"vol1": "生實藩",
+"vol2": "生実藩"
+},
+"seat_1869": "下総生實",
+"lord_1869": "森川內膳正",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 8785.0,
+"shizoku": 314.0,
+"troops": 144.0,
+"pension1873": 403.0,
+"debt1876": 17945.15,
+"bond1876": 16496.745
+}
+},
+"tahara": {
+"row": 191,
+"names": {
+"modern": "田原藩",
+"romanized": "Tahara",
+"vol1": "田原藩",
+"vol2": "田原藩"
+},
+"seat_1869": "三河田原",
+"lord_1869": "三宅備後守",
+"viewer": true,
+"v": {
+"yield": 12000.0,
+"population": 21752.0,
+"shizoku": 598.0,
+"troops": 150.0,
+"pension1873": 574.0,
+"debt1876": 110745.244,
+"bond1876": 21655.902
+}
+},
+"morioka": {
+"row": 194,
+"names": {
+"modern": "盛岡藩",
+"romanized": "Morioka",
+"vol1": "",
+"vol2": "盛岡藩"
+},
+"seat_1869": "岩代白石",
+"lord_1869": "南部甲斐守",
+"viewer": true,
+"v": {
+"yield": 130000.0,
+"population": 117527.0,
+"shizoku": null,
+"troops": null,
+"pension1873": 6858.0,
+"debt1876": 209513.101,
+"bond1876": 238183.072
+}
+},
+"ishioka": {
+"row": 197,
+"names": {
+"modern": "石岡藩",
+"romanized": "Ishioka",
+"vol1": "石岡藩",
+"vol2": "石岡藩"
+},
+"seat_1869": "常陸石岡",
+"lord_1869": "松平侍從",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 16913.0,
+"shizoku": 901.0,
+"troops": 150.0,
+"pension1873": 525.0,
+"debt1876": 47132.703,
+"bond1876": 19408.236
+}
+},
+"kanbe": {
+"row": 199,
+"names": {
+"modern": "神戸藩",
+"romanized": "Kanbe",
+"vol1": "神戸藩",
+"vol2": "神戸藩"
+},
+"seat_1869": "伊勢神戶",
+"lord_1869": "本多河內守",
+"viewer": true,
+"v": {
+"yield": 15000.0,
+"population": 9683.0,
+"shizoku": 427.0,
+"troops": 75.0,
+"pension1873": 667.0,
+"debt1876": 61895.67,
+"bond1876": 24103.502
+}
+},
+"fukui": {
+"row": 200,
+"names": {
+"modern": "福井藩",
+"romanized": "Fukui",
+"vol1": "福井藩",
+"vol2": ""
+},
+"seat_1869": "越前福井",
+"lord_1869": "松平越前守",
+"viewer": true,
+"v": {
+"yield": 320000.0,
+"population": 284935.0,
+"shizoku": 4819.0,
+"troops": 1580.0,
+"pension1873": 11101.0,
+"debt1876": 794602.876,
+"bond1876": 280731.523
+}
+},
+"fukuyama": {
+"row": 201,
+"names": {
+"modern": "福山藩",
+"romanized": "Fukuyama",
+"vol1": "福山藩",
+"vol2": ""
+},
+"seat_1869": "備後福山",
+"lord_1869": "阿部主計頭",
+"viewer": true,
+"v": {
+"yield": 110000.0,
+"population": 185858.0,
+"shizoku": 4423.0,
+"troops": 2300.0,
+"pension1873": 5558.0,
+"debt1876": 240269.536,
+"bond1876": 171869.956
+}
+},
+"fukuoka": {
+"row": 202,
+"names": {
+"modern": "福岡藩",
+"romanized": "Fukuoka",
+"vol1": "福岡藩",
+"vol2": ""
+},
+"seat_1869": "筑前福岡",
+"lord_1869": "黒田少将",
+"viewer": true,
+"v": {
+"yield": 520000.0,
+"population": 366330.0,
+"shizoku": 6769.0,
+"troops": 4272.0,
+"pension1873": 23425.0,
+"debt1876": 1806376.0,
+"bond1876": 510015.18
+}
+},
+"fukue": {
+"row": 204,
+"names": {
+"modern": "福江藩",
+"romanized": "Fukue",
+"vol1": "福江藩",
+"vol2": ""
+},
+"seat_1869": "肥前福江",
+"lord_1869": "五島飛彈守",
+"viewer": true,
+"v": {
+"yield": 12600.0,
+"population": 62294.0,
+"shizoku": 1718.0,
+"troops": 640.0,
+"pension1873": 646.0,
+"debt1876": 193113.872,
+"bond1876": 24587.122
+}
+},
+"fukuchiyama": {
+"row": 205,
+"names": {
+"modern": "福知山藩",
+"romanized": "Fukuchiyama",
+"vol1": "福知山藩",
+"vol2": ""
+},
+"seat_1869": "丹波福知山",
+"lord_1869": "朽木近江守",
+"viewer": true,
+"v": {
+"yield": 32000.0,
+"population": 31130.0,
+"shizoku": 845.0,
+"troops": 228.0,
+"pension1873": 1333.0,
+"debt1876": 167870.116,
+"bond1876": 36680.07
+}
+},
+"akizuki": {
+"row": 206,
+"names": {
+"modern": "秋月藩",
+"romanized": "Akizuki",
+"vol1": "",
+"vol2": "秋月藩"
+},
+"seat_1869": "筑前秋月",
+"lord_1869": "黒田甲斐守",
+"viewer": true,
+"v": {
+"yield": 50000.0,
+"population": 33084.0,
+"shizoku": 1212.0,
+"troops": 656.0,
+"pension1873": 2080.0,
+"debt1876": 166497.797,
+"bond1876": 60156.344
+}
+},
+"kasama": {
+"row": 208,
+"names": {
+"modern": "笠間藩",
+"romanized": "Kasama",
+"vol1": "笠間藩",
+"vol2": "笠間藩"
+},
+"seat_1869": "常陸笠間",
+"lord_1869": "牧野金丸",
+"viewer": true,
+"v": {
+"yield": 80000.0,
+"population": 44046.0,
+"shizoku": null,
+"troops": 614.0,
+"pension1873": 2518.0,
+"debt1876": 281652.947,
+"bond1876": 76433.89
+}
+},
+"sasayama": {
+"row": 209,
+"names": {
+"modern": "篠山藩",
+"romanized": "Sasayama",
+"vol1": "",
+"vol2": "篠山藩"
+},
+"seat_1869": "丹波笹山",
+"lord_1869": "青山左京大夫",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 58723.0,
+"shizoku": 2158.0,
+"troops": 552.0,
+"pension1873": 3632.0,
+"debt1876": 238756.219,
+"bond1876": 92802.814
+}
+},
+"yonezawa": {
+"row": 210,
+"names": {
+"modern": "米沢藩",
+"romanized": "Yonezawa",
+"vol1": "米澤藩",
+"vol2": "米澤藩"
+},
+"seat_1869": "羽前米澤",
+"lord_1869": "上杉式部大輔",
+"viewer": true,
+"v": {
+"yield": 147248.0,
+"population": 127277.0,
+"shizoku": 15801.0,
+"troops": 900.0,
+"pension1873": 6020.0,
+"debt1876": 445485.073,
+"bond1876": 100986.314
+}
+},
+"ayabe": {
+"row": 212,
+"names": {
+"modern": "綾部藩",
+"romanized": "Ayabe",
+"vol1": "",
+"vol2": "綾部藩"
+},
+"seat_1869": "丹波綾部",
+"lord_1869": "九鬼大隅守",
+"viewer": true,
+"v": {
+"yield": 19500.0,
+"population": 18373.0,
+"shizoku": 762.0,
+"troops": 100.0,
+"pension1873": 716.0,
+"debt1876": 52362.0,
+"bond1876": 21734.304
+}
+},
+"zeze": {
+"row": 213,
+"names": {
+"modern": "膳所藩",
+"romanized": "Zeze",
+"vol1": "",
+"vol2": "膳所藩"
+},
+"seat_1869": "近江膳所",
+"lord_1869": "本多主膳正",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 45723.0,
+"shizoku": 1858.0,
+"troops": 337.0,
+"pension1873": 2530.0,
+"debt1876": 263273.187,
+"bond1876": 56267.27
+}
+},
+"usuki": {
+"row": 214,
+"names": {
+"modern": "臼杵藩",
+"romanized": "Usuki",
+"vol1": "臼杵藩",
+"vol2": ""
+},
+"seat_1869": "豊後臼杵",
+"lord_1869": "稻葉右京亮",
+"viewer": true,
+"v": {
+"yield": 50060.0,
+"population": 77827.0,
+"shizoku": 3741.0,
+"troops": 900.0,
+"pension1873": 3527.0,
+"debt1876": 27677.315,
+"bond1876": 100571.647
+}
+},
+"naegi": {
+"row": 218,
+"names": {
+"modern": "苗木藩",
+"romanized": "Naegi",
+"vol1": "苗木藩",
+"vol2": ""
+},
+"seat_1869": "美濃苗木",
+"lord_1869": "遠山美濃守",
+"viewer": true,
+"v": {
+"yield": 10021.0,
+"population": 23748.0,
+"shizoku": 608.0,
+"troops": 50.0,
+"pension1873": 492.0,
+"debt1876": 62871.4,
+"bond1876": 18125.0
+}
+},
+"komono": {
+"row": 221,
+"names": {
+"modern": "菰野藩",
+"romanized": "Komono",
+"vol1": "",
+"vol2": "菰野藩"
+},
+"seat_1869": "伊勢菰野",
+"lord_1869": "土方大和守",
+"viewer": true,
+"v": {
+"yield": 11000.0,
+"population": 10064.0,
+"shizoku": 480.0,
+"troops": 104.0,
+"pension1873": 572.0,
+"debt1876": 18797.231,
+"bond1876": 20670.475
+}
+},
+"hasunoike": {
+"row": 222,
+"names": {
+"modern": "蓮池藩",
+"romanized": "Hasunoike",
+"vol1": "蓮池藩",
+"vol2": "蓮池藩"
+},
+"seat_1869": "肥前蓮池",
+"lord_1869": "鍋島甲斐守",
+"viewer": true,
+"v": {
+"yield": 52600.0,
+"population": 31349.0,
+"shizoku": 1770.0,
+"troops": 240.0,
+"pension1873": 2043.0,
+"debt1876": 47991.602,
+"bond1876": 63123.354
+}
+},
+"satsuma": {
+"row": 223,
+"names": {
+"modern": "薩摩藩",
+"romanized": "Satsuma",
+"vol1": "鹿兒島藩",
+"vol2": "鹿児島藩"
+},
+"seat_1869": "薩摩鹿児島",
+"lord_1869": "島津宰相",
+"viewer": true,
+"v": {
+"yield": 770800.0,
+"population": 896808.0,
+"shizoku": 192949.0,
+"troops": null,
+"pension1873": 29905.0,
+"debt1876": 1321199.551,
+"bond1876": 1322845.285
+}
+},
+"nishio": {
+"row": 226,
+"names": {
+"modern": "西尾藩",
+"romanized": "Nishio",
+"vol1": "西尾藩",
+"vol2": "西尾藩"
+},
+"seat_1869": "三河西尾",
+"lord_1869": "松平和泉守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 52078.0,
+"shizoku": 1507.0,
+"troops": 51.0,
+"pension1873": 2319.0,
+"debt1876": 312183.394,
+"bond1876": 78440.538
+}
+},
+"saijo": {
+"row": 227,
+"names": {
+"modern": "西条藩",
+"romanized": "Saijo",
+"vol1": "",
+"vol2": "西條藩"
+},
+"seat_1869": "伊豫西條",
+"lord_1869": "松平左京大夫",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": null,
+"shizoku": 1501.0,
+"troops": 237.0,
+"pension1873": 1819.0,
+"debt1876": 81007.0,
+"bond1876": 60548.594
+}
+},
+"ako": {
+"row": 235,
+"names": {
+"modern": "赤穂藩",
+"romanized": "Ako",
+"vol1": "",
+"vol2": "赤穂藩"
+},
+"seat_1869": "播磨赤穗",
+"lord_1869": "森越後守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 33067.0,
+"shizoku": 580.0,
+"troops": 150.0,
+"pension1873": 1073.0,
+"debt1876": 347125.963,
+"bond1876": 38142.51
+}
+},
+"ashikaga": {
+"row": 236,
+"names": {
+"modern": "足利藩",
+"romanized": "Ashikaga",
+"vol1": "",
+"vol2": "足利藩"
+},
+"seat_1869": "下野足利",
+"lord_1869": "戶田長門守",
+"viewer": true,
+"v": {
+"yield": 11000.0,
+"population": 17878.0,
+"shizoku": 419.0,
+"troops": null,
+"pension1873": 270.0,
+"debt1876": 21120.062,
+"bond1876": 10682.925
+}
+},
+"ashimori": {
+"row": 237,
+"names": {
+"modern": "足守藩",
+"romanized": "Ashimori",
+"vol1": "",
+"vol2": "足守藩"
+},
+"seat_1869": "備中足守",
+"lord_1869": "木下備中守",
+"viewer": true,
+"v": {
+"yield": 25000.0,
+"population": 17453.0,
+"shizoku": 633.0,
+"troops": 165.0,
+"pension1873": 1052.0,
+"debt1876": 118158.324,
+"bond1876": 35000.0
+}
+},
+"gujo": {
+"row": 238,
+"names": {
+"modern": "郡上藩",
+"romanized": "Gujō",
+"vol1": "郡上藩",
+"vol2": ""
+},
+"seat_1869": "美濃郡上",
+"lord_1869": "青山大膳亮",
+"viewer": true,
+"v": {
+"yield": 48000.0,
+"population": 55668.0,
+"shizoku": 977.0,
+"troops": 276.0,
+"pension1873": 1597.0,
+"debt1876": 217830.469,
+"bond1876": 54479.453
+}
+},
+"koriyama": {
+"row": 239,
+"names": {
+"modern": "郡山藩",
+"romanized": "Koriyama",
+"vol1": "",
+"vol2": "郡山藩"
+},
+"seat_1869": "大和郡山",
+"lord_1869": "栁澤侍從",
+"viewer": true,
+"v": {
+"yield": 151288.0,
+"population": 102426.0,
+"shizoku": 4468.0,
+"troops": 1361.0,
+"pension1873": 5949.0,
+"debt1876": 205833.38,
+"bond1876": 178253.606
+}
+},
+"nagaoka": {
+"row": 243,
+"names": {
+"modern": "長岡藩",
+"romanized": "Nagaoka",
+"vol1": "長岡藩",
+"vol2": ""
+},
+"seat_1869": "越後長岡",
+"lord_1869": "牧野鋭橘",
+"viewer": true,
+"v": {
+"yield": 24000.0,
+"population": null,
+"shizoku": 3173.0,
+"troops": 828.0,
+"pension1873": 1050.0,
+"debt1876": null,
+"bond1876": 44394.882
+}
+},
+"choshu": {
+"row": 245,
+"names": {
+"modern": "長州藩",
+"romanized": "Choshu",
+"vol1": "山口藩",
+"vol2": ""
+},
+"seat_1869": "周防山口",
+"lord_1869": "毛利宰相",
+"viewer": true,
+"v": {
+"yield": 369000.0,
+"population": 66463.0,
+"shizoku": 11589.0,
+"troops": 8058.5,
+"pension1873": 23276.0,
+"debt1876": 1935814.696,
+"bond1876": 1107755.125
+}
+},
+"sekiyado": {
+"row": 246,
+"names": {
+"modern": "関宿藩",
+"romanized": "Sekiyado",
+"vol1": "",
+"vol2": "関宿藩"
+},
+"seat_1869": "下總關宿",
+"lord_1869": "久世順吉",
+"viewer": true,
+"v": {
+"yield": 48000.0,
+"population": 49058.0,
+"shizoku": 1185.0,
+"troops": 218.0,
+"pension1873": 1555.0,
+"debt1876": 184500.558,
+"bond1876": 57288.323
+}
+},
+"suzaka": {
+"row": 248,
+"names": {
+"modern": "須坂藩",
+"romanized": "Suzaka",
+"vol1": "",
+"vol2": "須坂藩"
+},
+"seat_1869": "信濃須坂",
+"lord_1869": "堀長門守",
+"viewer": true,
+"v": {
+"yield": 10053.0,
+"population": 11315.0,
+"shizoku": 431.0,
+"troops": 106.0,
+"pension1873": 433.0,
+"debt1876": 26217.172,
+"bond1876": 30492.492
+}
+},
+"obi": {
+"row": 249,
+"names": {
+"modern": "飫肥藩",
+"romanized": "Obi",
+"vol1": "飫肥藩",
+"vol2": "飫肥藩"
+},
+"seat_1869": "日向飫肥",
+"lord_1869": "伊東左京大夫",
+"viewer": true,
+"v": {
+"yield": 51080.0,
+"population": 48285.0,
+"shizoku": 5882.0,
+"troops": 347.0,
+"pension1873": 2334.0,
+"debt1876": 81970.091,
+"bond1876": 65000.0
+}
+},
+"iiyama": {
+"row": 250,
+"names": {
+"modern": "飯山藩",
+"romanized": "Iiyama",
+"vol1": "飯山藩",
+"vol2": ""
+},
+"seat_1869": "信濃飯山",
+"lord_1869": "本多乙次郎",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 30365.0,
+"shizoku": 869.0,
+"troops": 165.0,
+"pension1873": 1197.0,
+"debt1876": 69916.175,
+"bond1876": 38886.519
+}
+},
+"iida": {
+"row": 251,
+"names": {
+"modern": "飯田藩",
+"romanized": "Iida",
+"vol1": "飯田藩",
+"vol2": "飯田藩"
+},
+"seat_1869": "信濃飯田",
+"lord_1869": "堀美濃守",
+"viewer": true,
+"v": {
+"yield": 17000.0,
+"population": 26580.0,
+"shizoku": 1075.0,
+"troops": 283.0,
+"pension1873": 1004.0,
+"debt1876": 80960.336,
+"bond1876": 30010.52
+}
+},
+"iino": {
+"row": 252,
+"names": {
+"modern": "飯野藩",
+"romanized": "Iino",
+"vol1": "飯野藩",
+"vol2": "飯野藩"
+},
+"seat_1869": "上總飯野",
+"lord_1869": "保科彈正忠",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 21433.0,
+"shizoku": 638.0,
+"troops": 92.0,
+"pension1873": 750.0,
+"debt1876": 89619.367,
+"bond1876": 26761.418
+}
+},
+"tatebayashi": {
+"row": 254,
+"names": {
+"modern": "館林藩",
+"romanized": "Tatebayashi",
+"vol1": "館林藩",
+"vol2": "館林藩"
+},
+"seat_1869": "上野館林",
+"lord_1869": "秋元但馬守",
+"viewer": true,
+"v": {
+"yield": 60000.0,
+"population": 75057.0,
+"shizoku": 1525.0,
+"troops": 814.0,
+"pension1873": 3745.0,
+"debt1876": 361400.992,
+"bond1876": 168201.088
+}
+},
+"tate": {
+"row": 255,
+"names": {
+"modern": "館藩",
+"romanized": "Tate",
+"vol1": "館藩",
+"vol2": "館藩"
+},
+"seat_1869": "松前舘",
+"lord_1869": "松前勝千代",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 79792.0,
+"shizoku": 5703.0,
+"troops": 1249.0,
+"pension1873": 2330.0,
+"debt1876": 392952.733,
+"bond1876": 107881.306
+}
+},
+"takatori": {
+"row": 256,
+"names": {
+"modern": "高取藩",
+"romanized": "Takatori",
+"vol1": "高取藩",
+"vol2": "高取藩"
+},
+"seat_1869": "大和高取",
+"lord_1869": "植村羽前守",
+"viewer": true,
+"v": {
+"yield": 25000.0,
+"population": null,
+"shizoku": 576.0,
+"troops": 166.0,
+"pension1873": 1270.0,
+"debt1876": 64931.011,
+"bond1876": 42620.263
+}
+},
+"takashima": {
+"row": 259,
+"names": {
+"modern": "高島藩",
+"romanized": "Takashima",
+"vol1": "高島藩",
+"vol2": "高島藩"
+},
+"seat_1869": "信濃高島",
+"lord_1869": "諏訪伊勢守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 59926.0,
+"shizoku": 1933.0,
+"troops": 462.0,
+"pension1873": 1607.0,
+"debt1876": 70932.75,
+"bond1876": 49321.125
+}
+},
+"takasaki": {
+"row": 260,
+"names": {
+"modern": "高崎藩",
+"romanized": "Takasaki",
+"vol1": "高崎藩",
+"vol2": "高崎藩"
+},
+"seat_1869": "上野髙﨑",
+"lord_1869": "大河內右京亮",
+"viewer": true,
+"v": {
+"yield": 82000.0,
+"population": 97550.0,
+"shizoku": 2815.0,
+"troops": 735.0,
+"pension1873": 3311.0,
+"debt1876": 423057.403,
+"bond1876": 129010.219
+}
+},
+"takamatsu": {
+"row": 261,
+"names": {
+"modern": "高松藩",
+"romanized": "Takamatsu",
+"vol1": "高松藩",
+"vol2": "高松藩"
+},
+"seat_1869": "讚岐髙松",
+"lord_1869": "松平讚岐守",
+"viewer": true,
+"v": {
+"yield": 120000.0,
+"population": 305191.0,
+"shizoku": 10122.0,
+"troops": 1600.0,
+"pension1873": 10576.0,
+"debt1876": null,
+"bond1876": 301933.22
+}
+},
+"takatsuki": {
+"row": 263,
+"names": {
+"modern": "高槻藩",
+"romanized": "Takatsuki",
+"vol1": "高槻藩",
+"vol2": "高槻藩"
+},
+"seat_1869": "攝津高槻",
+"lord_1869": "永井日向守",
+"viewer": true,
+"v": {
+"yield": 36000.0,
+"population": 21558.0,
+"shizoku": 1445.0,
+"troops": 264.0,
+"pension1873": 1744.0,
+"debt1876": 186284.714,
+"bond1876": 60159.746
+}
+},
+"takada": {
+"row": 265,
+"names": {
+"modern": "高田藩",
+"romanized": "Takada",
+"vol1": "",
+"vol2": "高田藩"
+},
+"seat_1869": "越後髙田",
+"lord_1869": "榊原侍從",
+"viewer": true,
+"v": {
+"yield": 150000.0,
+"population": 168776.0,
+"shizoku": 4032.0,
+"troops": 1152.0,
+"pension1873": 4841.0,
+"debt1876": 118480.0,
+"bond1876": 131465.775
+}
+},
+"takato": {
+"row": 266,
+"names": {
+"modern": "高遠藩",
+"romanized": "Takato",
+"vol1": "高遠藩",
+"vol2": "高遠藩"
+},
+"seat_1869": "信濃高遠",
+"lord_1869": "內藤若狹守",
+"viewer": true,
+"v": {
+"yield": 33000.0,
+"population": null,
+"shizoku": 1250.0,
+"troops": 320.0,
+"pension1873": 1533.0,
+"debt1876": 99999.71,
+"bond1876": 44242.73
+}
+},
+"takanabe": {
+"row": 267,
+"names": {
+"modern": "高鍋藩",
+"romanized": "Takanabe",
+"vol1": "高鍋藩",
+"vol2": "高鍋藩"
+},
+"seat_1869": "日向高鍋",
+"lord_1869": "秋月長門守",
+"viewer": true,
+"v": {
+"yield": 27000.0,
+"population": 43344.0,
+"shizoku": 2097.0,
+"troops": 374.0,
+"pension1873": 1674.0,
+"debt1876": 42494.755,
+"bond1876": 90957.763
+}
+},
+"takasu": {
+"row": 268,
+"names": {
+"modern": "高須藩",
+"romanized": "Takasu",
+"vol1": "",
+"vol2": "高須藩"
+},
+"seat_1869": "美濃高須",
+"lord_1869": "松平範次郎",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": null,
+"shizoku": 1231.0,
+"troops": 302.0,
+"pension1873": 663.0,
+"debt1876": 52215.327,
+"bond1876": 24292.691
+}
+},
+"tottori": {
+"row": 270,
+"names": {
+"modern": "鳥取藩",
+"romanized": "Tottori",
+"vol1": "鳥取藩",
+"vol2": "鳥取藩"
+},
+"seat_1869": "因幡鳥取",
+"lord_1869": "池田中納言",
+"viewer": true,
+"v": {
+"yield": 325000.0,
+"population": 371640.0,
+"shizoku": 8605.0,
+"troops": 3974.0,
+"pension1873": 17898.0,
+"debt1876": 969131.679,
+"bond1876": 429956.05
+}
+},
+"toba": {
+"row": 271,
+"names": {
+"modern": "鳥羽藩",
+"romanized": "Toba",
+"vol1": "鳥羽藩",
+"vol2": "鳥羽藩"
+},
+"seat_1869": "志摩鳥羽",
+"lord_1869": "稻垣對馬守",
+"viewer": true,
+"v": {
+"yield": 30000.0,
+"population": 53521.0,
+"shizoku": 1191.0,
+"troops": 260.0,
+"pension1873": 1292.0,
+"debt1876": 297316.864,
+"bond1876": 46880.75
+}
+},
+"kashima": {
+"row": 276,
+"names": {
+"modern": "鹿島藩",
+"romanized": "Kashima",
+"vol1": "鹿島藩",
+"vol2": "鹿島藩"
+},
+"seat_1869": "肥前鹿島",
+"lord_1869": "鍋島備中守",
+"viewer": true,
+"v": {
+"yield": 20000.0,
+"population": 13721.0,
+"shizoku": null,
+"troops": 288.0,
+"pension1873": 949.0,
+"debt1876": null,
+"bond1876": 32854.216
+}
+},
+"aso": {
+"row": 277,
+"names": {
+"modern": "麻生藩",
+"romanized": "Aso",
+"vol1": "",
+"vol2": "麻生藩"
+},
+"seat_1869": "常陸麻生",
+"lord_1869": "新莊下野守",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 9092.0,
+"shizoku": 405.0,
+"troops": 106.0,
+"pension1873": 471.0,
+"debt1876": 41148.75,
+"bond1876": 17978.13
+}
+},
+"asada": {
+"row": 278,
+"names": {
+"modern": "麻田藩",
+"romanized": "Asada",
+"vol1": "",
+"vol2": "麻田藩"
+},
+"seat_1869": "攝津麻田",
+"lord_1869": "青木民部少輔",
+"viewer": true,
+"v": {
+"yield": 10000.0,
+"population": 10341.0,
+"shizoku": 313.0,
+"troops": 60.0,
+"pension1873": 479.0,
+"debt1876": 40162.741,
+"bond1876": 18125.0
+}
+},
+"kurobane": {
+"row": 281,
+"names": {
+"modern": "黒羽藩",
+"romanized": "Kurobane",
+"vol1": "黒羽藩",
+"vol2": ""
+},
+"seat_1869": "下野黑羽",
+"lord_1869": "大關美作守",
+"viewer": true,
+"v": {
+"yield": 18000.0,
+"population": 19493.0,
+"shizoku": 837.0,
+"troops": 567.0,
+"pension1873": 534.0,
+"debt1876": 8940.916,
+"bond1876": 71728.664
+}
+}
+}
+}

@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="How the transcription of the Hansei Ichiran and the domain-level file were made, checked and corrected, with the changes made from 23 September to 27 November 2026.">
+
+<title>How the Hansei Ichiran dataset was built – Hansei Ichiran (藩制一覧)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f6582e7179c41ca8388500b0717de4b9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Hansei Ichiran</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../viewer/index.html"> 
+<span class="menu-text">Read the survey</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-the-survey" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">The survey</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-the-survey">    
+        <li>
+    <a class="dropdown-item" href="../survey/index.html">
+ <span class="dropdown-text">The Hansei Ichiran</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../survey/reading-a-page.html">
+ <span class="dropdown-text">How to read a page</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../survey/terms.html">
+ <span class="dropdown-text">Terms</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../domains/index.html"> 
+<span class="menu-text">Domains</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../map/index.html"> 
+<span class="menu-text">Map</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sources/index.html"> 
+<span class="menu-text">Sources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../history/index.html"> 
+<span class="menu-text">History</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-documents" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Documents</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-documents">    
+        <li>
+    <a class="dropdown-item" href="../documents/index.html">
+ <span class="dropdown-text">The documents</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../documents/reading/index.html">
+ <span class="dropdown-text">Reading the documents</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-data" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Data</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-data">    
+        <li>
+    <a class="dropdown-item" href="../data/index.html">
+ <span class="dropdown-text">The dataset</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../data/codebook.html">
+ <span class="dropdown-text">Codebook</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../data/how-the-dataset-was-built.html">
+ <span class="dropdown-text">How the dataset was built</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-source-and-the-images" id="toc-the-source-and-the-images" class="nav-link active" data-scroll-target="#the-source-and-the-images">1. The source and the images</a></li>
+  <li><a href="#transcription" id="toc-transcription" class="nav-link" data-scroll-target="#transcription">2. Transcription</a></li>
+  <li><a href="#checks-on-the-transcription" id="toc-checks-on-the-transcription" class="nav-link" data-scroll-target="#checks-on-the-transcription">3. Checks on the transcription</a></li>
+  <li><a href="#rules-for-recording-what-is-printed" id="toc-rules-for-recording-what-is-printed" class="nav-link" data-scroll-target="#rules-for-recording-what-is-printed">4. Rules for recording what is printed</a></li>
+  <li><a href="#other-sources" id="toc-other-sources" class="nav-link" data-scroll-target="#other-sources">5. Other sources</a></li>
+  <li><a href="#accuracy-and-known-limits" id="toc-accuracy-and-known-limits" class="nav-link" data-scroll-target="#accuracy-and-known-limits">6. Accuracy and known limits</a></li>
+  <li><a href="#the-use-of-claude-and-the-division-of-labour" id="toc-the-use-of-claude-and-the-division-of-labour" class="nav-link" data-scroll-target="#the-use-of-claude-and-the-division-of-labour">7. The use of Claude and the division of labour</a></li>
+  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">8. Files</a></li>
+  <li><a href="#changes-from-23-september-to-27-november-2026" id="toc-changes-from-23-september-to-27-november-2026" class="nav-link" data-scroll-target="#changes-from-23-september-to-27-november-2026">9. Changes from 23 September to 27 November 2026</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">How the Hansei Ichiran dataset was built</h1>
+</div>
+
+<div>
+  <div class="description">
+    How the transcription of the Hansei Ichiran and the domain-level file were made, checked and corrected, with the changes made from 23 September to 27 November 2026.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="byline">
+<p>By Jedediah Pida-Reese</p>
+</div>
+<p>I built this dataset between April and September 2026 from page images of the Hansei Ichiran (藩制一覽表), the survey of Japan’s domains that the early Meiji government conducted in 1869 and 1870. Claude, the language model made by Anthropic, read the page images and wrote the scripts that assemble the data, and I set the standards the data had to meet and ruled on disputed readings. The procedure changed several times as errors came to light, and each section below gives the dates of those changes.</p>
+<section id="the-source-and-the-images" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="the-source-and-the-images">1. The source and the images</h2>
+<p>I used the edition of Ōtsuka Takematsu (大塚武松), published by the Nihon Shiseki Kyōkai (日本史籍協會) in two volumes in 1928 and 1929. According to the edition’s preface, the domains sent their reports, called returns, to the Dajōkan, the early Meiji central government, in 1869 and 1870, and the government’s Office of Historiography appears to have compiled the returns into nine numbered parts. Parts 1 to 7 record each domain’s land, taxes, population and products, and parts 8 and 9 record its officials and troops. Volume 1 holds parts 1 to 5, and volume 2 holds parts 6 to 9.</p>
+<p>The page images are the National Diet Library’s digital copy of the edition, which is in the public domain (NDL Digital Collections, persistent IDs 1444759 and 1444774 for volumes 1 and 2). I downloaded them on 22 October 2025. Each image shows two facing printed pages, and I call one printed page a half-page; the 485 images hold 970 half-pages, of which 902 are numbered pages of the survey. The text is printed in vertical columns read from right to left, and its figures are printed in kanji numerals, in which each place value has its own character (十 for ten, 千 for thousand). Misreading one such character therefore multiplies or divides a figure by ten or more.</p>
+</section>
+<section id="transcription" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="transcription">2. Transcription</h2>
+<p>On 1 April 2026 an AI assistant sent every half-page to OCR.Space, a commercial optical character recognition (OCR) service, on my behalf. Of the 228 domain entries the service returned, only 15 gave a usable kokudaka, a domain’s assessed yield in koku of rice, the koku being about 180 litres (Crawcour 1989, 607). On 13 May I set the OCR output aside, and no value in the dataset comes from it.</p>
+<p>From 13 May Claude read the page images directly. Claude worked in two ways. In a conversation with me, which I call the directing session, it planned each step, wrote the scripts, launched agents and re-read what they found. The agents, separate instances of Claude each given its own instructions and half-pages, did most of the reading. A script merged their transcriptions into the page-level transcription (MASTER_hansei_ichiran.csv), in which each row records one printed item, which I call a field: its domain, its page, the label printed beside it, the characters printed, and the figure in arabic numerals. A second script, which I call the build, makes from the page-level transcription the domain-level file (analytic_wide.csv), which has one row per domain.</p>
+<p>Agents made the first transcription on 13 and 14 May, one part at a time. Claude first checked it against a table of domain populations and yields in Japanese Wikipedia. From 18 May I no longer accepted agreement with a web source as confirmation, and a value counted as verified only once someone had read it on the image of its page.</p>
+<p>At the end of May I had Claude re-transcribe both volumes. From 3 to 7 June, 424 agents read 847 of the 970 half-pages, most of them reading the two half-pages of one image together so that each agent saw a domain’s component figures and its printed totals at once. A script then compared the new transcription with the old one, and 4,751 of the 5,970 stored figures agreed within 0.5 percent. Agents re-read the other 1,219 on enlarged images and proposed 714 corrections, Claude re-read all 714 in the directing session, and on 10 June Claude changed 710 stored figures, or 11.9 percent of the 5,970 compared. From 10 to 20 June agents checked the 8,747 figures that the new transcription held and the old one lacked. A second agent re-read 2,506 of them, a third settled 212 disagreements between the first two, and on 21 June Claude added 75 of the figures to the page-level transcription and made 104 further corrections.</p>
+</section>
+<section id="checks-on-the-transcription" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="checks-on-the-transcription">3. Checks on the transcription</h2>
+<p>Claude found further errors through four checks of other kinds.</p>
+<p>On 28 May I pointed out to Claude that the survey is printed in vertical columns read from right to left. Each domain’s entry begins with a marker, a circle followed by the domain’s name, so a column printed to the right of a marker is read before it and belongs to the preceding domain’s entry. Agents who had not applied this rule had filed some figures under the wrong domain: the 896,808 persons stored as Tosa’s population, for example, were Satsuma’s, printed to the right of Tosa’s marker. Claude applied the rule to every half-page on which the page-level transcription placed two or more domains, and on 2 July to every half-page of volume 1 on which a marker is printed, and moved a total of 57 rows to the right domain.</p>
+<p>Counts of people end with the counter 人 (persons), which resembles 八 (eight), so a misread counter adds a final 8 to a count. On 28 May Claude checked the 178 stored counts of people that ended in 8 and at first reported no errors; after I questioned that result, Claude and four agents read 159 of them on enlarged images and found 27 wrong. From that day Claude read characters on images enlarged to at least 3.6 times the width of the scan, treated an agent’s reading as a candidate until Claude had read it again, and changed no value for Satsuma, Chōshū, Tosa or Saga, the four domains the accompanying paper studies most closely, without my approval.</p>
+<p>From 30 June Claude built a page viewer, published on this site, that shows each half-page with a box around every printed item beside its transcription. Two agents prepared each half-page: one placed the boxes and transcribed every item, and a second, instructed to assume that every box was wrong, checked that work. The page viewer therefore holds a second transcription of the survey made independently of the first transcription. By 20 September it covered 912 of the 970 half-pages. Where the two transcriptions disagreed, Claude listed the disagreement and changed a stored figure only after reading it on the image and receiving my approval; 301 disagreements had accumulated by 29 August. Building the page viewer also showed that 47 half-pages, 21 of them in part 1, had been left almost untranscribed, and on 30 August and 10 September agents read them and Claude imported 478 figures.</p>
+<p>On 20 September Claude ran a script that converts each kanji numeral into an arabic number by fixed rules and compares it with the arabic figure stored beside it. Of 4,785 rows the script could convert, 247 disagreed. One agent per half-page read each of those rows on the image, and on 22 September, with my approval, Claude corrected 204 rows whose new kanji and new arabic figure agreed with each other. Two agents, each reading without seeing the other’s work, re-read the remaining rows, and I ruled on the 12 whose placement they disputed.</p>
+</section>
+<section id="rules-for-recording-what-is-printed" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="rules-for-recording-what-is-printed">4. Rules for recording what is printed</h2>
+<p>The columns taken from the survey hold only what is printed on its pages, and each rule below took effect on the date given. From 28 May, where no figure is printed but a note such as 記セス (not recorded), 未詳 (unknown) or 追テ取調 (to be investigated later), the note is stored and the figure is left blank. From 30 May, where figures printed in one entry are inconsistent with each other, the printed figures are kept and the inconsistency is noted. From 22 June, where the two volumes give different figures for one domain, both are kept. From 5 August each row that records troops holds the number of units, the number of men, and whether the number of men is printed or computed. From 9 August each figure is stored with the unit printed beside it. From 16 August Claude corrects a misreading without waiting for my ruling once it has compared the enlarged character with a clear example of the same character and checked the figure against the printed totals, and it keeps a copy of the file and an image of the character for each correction. From 13 September the page-level transcription is changed only to match the page, never to agree with another source, and any value made by choosing between printed figures, converting units, adding subtotals or reconciling sources is a derived value, stored in a column of its own. From 22 September each field’s label is written exactly as printed, and a label printed with no figure beneath it is recorded as blank.</p>
+</section>
+<section id="other-sources" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="other-sources">5. Other sources</h2>
+<p>The domain-level file also holds values from other sources, each in a separately labelled column. For 13 domains for which Claude found no kokudaka in the survey’s first volume, the kokudaka comes from the 1872 register of former yields (旧高旧領取調帳), which Claude queried village by village in the database of the National Museum of Japanese History and summed for each domain. Appeals by domains over their debts in 1870 and 1871 come from the Dajōkan gazette (太政官日誌); Claude used the gazette’s OCR text only to find each appeal and read every value from an image at least 1,500 pixels wide. The side each domain took in the Boshin War of 1868 and 1869 was coded on 9 to 11 September from the gazette’s decrees and from the Fukkoki (復古記), a chronicle of the Restoration with an index volume that lists its subject headings and their pages: of the 282 domains recoded, 237 are coded imperial, 34 are coded pro-shogunate and 11 are coded neutral, and the other 3 domains keep an earlier coding. Claude coded 129 of the 282 from the chronicle’s index of headings alone, without reading the pages the index cites. The column boshin_alignment_how records how each domain was coded.</p>
+<p>On 13 September Claude separated the survey’s values from the values of other sources. The file hi_only.csv holds the 56 columns of survey data for the 285 domains, non_hi_by_source.csv holds the columns from other sources, and COLUMN_PROVENANCE.csv gives the source of each of the domain-level file’s 157 columns and whether that source may be cited.</p>
+</section>
+<section id="accuracy-and-known-limits" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="accuracy-and-known-limits">6. Accuracy and known limits</h2>
+<p>The only random sample drawn from all numeric cells of the page-level transcription, on 30 May, found 1 error in 42 cells, or 2.4 percent (95 percent confidence interval, 0.4 to 12.3 percent). That sample predates the re-transcription, the page viewer and the September check, and no random sample has been drawn since, so I have no current estimate of the share of values still in error. Many of the errors found share one property: a misread place-value character produces a figure that is wrong by a factor of ten or more but still plausible, so a search for implausible values does not find it. Of the 149 quantities of products in the page-level transcription, 19, or 12.8 percent, had been stored wrongly before a complete re-reading of them on 31 May and 1 June.</p>
+<p>On 13 September Claude compiled from its notes a list of 424 reading errors found up to that date, and the list held 530 by 23 September. Table 1 groups the first 424 by kind.</p>
+<p>Table 1. Reading errors found by 13 September 2026</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Kind of error</th>
+<th style="text-align: right;">Errors</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Look-alike character read for another</td>
+<td style="text-align: right;">149</td>
+</tr>
+<tr class="even">
+<td>Stroke or numeral added where none is printed</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr class="odd">
+<td>Stroke or digit dropped</td>
+<td style="text-align: right;">49</td>
+</tr>
+<tr class="even">
+<td>Field label misread</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="odd">
+<td>Old and new character forms confused</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr class="even">
+<td>Domain name misread, or a line attached to the wrong domain</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>Other</td>
+<td style="text-align: right;">76</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td style="text-align: right;">424</td>
+</tr>
+</tbody>
+</table>
+<p>Several limits remain as of 23 September 2026. The 264 rows of retainer counts that Claude inserted on 24 June were taken from the agents’ readings of June alone and have no link to an image of their page. Of the 912 half-pages in the page viewer, 56 have no row in the page-level transcription, and figures are printed on some of them; Nihonmatsu’s 6,917 households and 37,307 persons, on the right half of image 44 of volume 1, are an example. Some troop totals that Claude computed on 29 May are still stored among the survey’s figures rather than in columns of their own. Six columns of the domain-level file still hold values taken from a Japanese Wikipedia article: kazoku_persons and five columns of population, household and yield figures that the article attributes to the Meiji Shiyō and other registers. COLUMN_PROVENANCE.csv names those registers rather than the article as the source of the five. The five have not been checked against those registers. The rank each former lord’s house received in the peerage of 1884 also comes from Wikipedia, and for five houses a lower rank is printed in the Kanpō (官報), the government’s official gazette. Finally, 21 corrections made on 22 September and 20 rows flagged for removal await my decision, and so does the question whether Kokura and Toyotsu, which the file holds as two rows, are one domain.</p>
+</section>
+<section id="the-use-of-claude-and-the-division-of-labour" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="the-use-of-claude-and-the-division-of-labour">7. The use of Claude and the division of labour</h2>
+<p>Claude did the reading and the programming described here. Of the 266 commits that record changes to the project’s files between 20 May and 23 September 2026, 263 name a Claude model as co-author, from Claude Opus 4.7 in May to Claude Opus 5.5 in September; the scripts that launched agents name no model, and an agent launched without a named model runs on the model of the session that launched it, so the agents ran on the directing session’s model. No model is recorded for the work of 13 to 19 May, and the April OCR run used a different AI assistant. I set the scope of each step and the standard a value had to meet, ruled on the readings put to me, approved every change to the four focal domains and the 204 corrections of 22 September, and, as far as I can reconstruct, approved the 710 corrections of 10 June before they were applied. I built the dataset as my share of the work on the paper I am writing with David Crego of Texas Tech University.</p>
+</section>
+<section id="files" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="files">8. Files</h2>
+<p>The dataset consists of the page-level transcription (MASTER_hansei_ichiran.csv), the domain-level file (analytic_wide.csv), the survey-only and other-source files (hi_only.csv and non_hi_by_source.csv), the column provenance file (COLUMN_PROVENANCE.csv), the log of every correction with the value before and after and the page checked, the list of reading errors, and the scripts that build the domain-level file from the page-level transcription. I will release them together with the paper.</p>
+</section>
+<section id="changes-from-23-september-to-27-november-2026" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="changes-from-23-september-to-27-november-2026">9. Changes from 23 September to 27 November 2026</h2>
+<p>Sections 1 to 8 describe the dataset as it stood on 23 September 2026, when I wrote them. This section records what changed after they were written, from the evening of that day to 27 November.</p>
+<p>On the evening of 23 September the page-level transcription had 8,280 rows. Claude then added to it 5,901 figures that the agents who prepared the page viewer had read and the transcription lacked, each after an agent shown only an enlarged image of the figure had read it again. On 24 September Claude moved 75 rows to the domain whose entry they stand in. On 27 September Claude applied 1,008 corrections that agents had drawn from the notes of the agents who read every domain’s troop lines and that a second agent had checked on the image. Of those corrections, 133 moved rows to the domain whose entry they stand in. On 15 and 16 November Claude made 212 corrections to rows of retainer counts and yields and, at my word, deleted ten rows.</p>
+<p>On 18 October I ruled that Kokura and Toyotsu are one lord’s house and that Shibayama and Matsuo are one lord’s house. Claude merged each pair into one row of the domain-level file, which went from 285 to 283 rows.</p>
+<p>On 24 September I ruled that a domain’s troop total is the figure its own pages print and that the figures of both volumes are recorded. By 26 September agents had read the troop lines of every domain, a second agent had checked each line, and Claude had changed 130 totals. On 14 November I ruled that a total is the persons printed plus each unit multiplied by the persons printed for one unit. On 15 November I ruled that the total is the figure of volume 2 where both volumes print one, and that the figure of volume 1 is kept beside it.</p>
+<p>On 14 and 15 November I ruled that each domain’s retainer count comes from the survey’s own figures for its two classes of retainers, 士族 (shizoku) and 卒 (sotsu). On 15 November agents read every line of those figures, and a second agent confirmed 703 of the 732 lines and corrected 27. From those lines Claude built counts of retainer households for 248 domains and of retainer persons for 263.</p>
+<p>On 15 November agents read the Fukkoki’s narrative for 123 of the domains that Claude had coded from the chronicle’s index of headings alone, and the narrative agreed with the code for 120 of them. I ruled on the other 3, and on 16 November I ruled on the three codes left open since September. On 26 November the domain-level file coded 235 domains as imperial, 33 as pro-shogunate, 14 as neutral and 1 as anti-shogunate.</p>
+<p>On 8 November I ruled that each house’s rank in the peerage of July 1884 be kept in a column of its own, and by 14 November Claude had filled that column from the Kanpō for 273 domains.</p>
+<p>Table 2. Documents transcribed, 13 September to 26 November 2026</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Document</th>
+<th>Held at (NDL: National Diet Library; NAJ: National Archives of Japan)</th>
+<th style="text-align: right;">Domains covered</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>太政官日誌, Meiji 2, no. 68: governors appointed in June 1869</td>
+<td>NDL, PID 787640</td>
+<td style="text-align: right;">262</td>
+</tr>
+<tr class="even">
+<td>華族名鑑 (directory of the peerage), 1900</td>
+<td>NDL, PID 780629</td>
+<td style="text-align: right;">277</td>
+</tr>
+<tr class="odd">
+<td>Kasumi Kaikan, 平成新修旧華族家系大成 (genealogies of the peerage houses), 1996</td>
+<td>Print copy</td>
+<td style="text-align: right;">280</td>
+</tr>
+<tr class="even">
+<td>太政官日誌, reward lists of 1869</td>
+<td>NDL, PIDs 787639, 787640, 787643</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td>明治財政史, vol.&nbsp;8 (1904): debts by domain</td>
+<td>NDL, PIDs 993253, 1449517</td>
+<td style="text-align: right;">275</td>
+</tr>
+<tr class="even">
+<td>Ministry of Finance, inquiry on the lords’ house stipends, December 1873</td>
+<td>NAJ, item 3032328</td>
+<td style="text-align: right;">280</td>
+</tr>
+<tr class="odd">
+<td>新舊公債一藩限一覽表 (debts and bonds by domain), 1876</td>
+<td>NAJ, file 3009677</td>
+<td style="text-align: right;">269</td>
+</tr>
+<tr class="even">
+<td>Troops of 1868–69, in 補正明治史要附録表 (1886)</td>
+<td>NDL, PID 773545</td>
+<td style="text-align: right;">213</td>
+</tr>
+<tr class="odd">
+<td>Ishikawa Kenjirō, 大阪大学経済学 22, no. 3 (1972): bonds of 1876</td>
+<td>Journal</td>
+<td style="text-align: right;">280</td>
+</tr>
+<tr class="even">
+<td>秩禄処分参考書 (1924): rice prices of 1875 by locality</td>
+<td>NDL, PID 1903987</td>
+<td style="text-align: right;">none</td>
+</tr>
+<tr class="odd">
+<td>知藩事表 (table of the domain governors), three copies</td>
+<td>NDL, PIDs 773545, 1151968; NAJ, item 1379316</td>
+<td style="text-align: right;">280</td>
+</tr>
+<tr class="even">
+<td>大日本貨幣史: domain paper money</td>
+<td>NDL, PIDs 800612–800617</td>
+<td style="text-align: right;">141</td>
+</tr>
+<tr class="odd">
+<td>華族敍爵内規 (rule for peerage ranks), 1884</td>
+<td>NAJ, item 627752</td>
+<td style="text-align: right;">none</td>
+</tr>
+<tr class="even">
+<td>藩債輯錄 (domain debts), 1877</td>
+<td>明治前期財政経済史料集成, vol.&nbsp;9 (1962)</td>
+<td style="text-align: right;">277</td>
+</tr>
+<tr class="odd">
+<td>華族禄高取調 (register of the lords’ house stipends), 1871</td>
+<td>Waseda University Library, 大隈文書 イ14 A2111</td>
+<td style="text-align: right;">266</td>
+</tr>
+<tr class="even">
+<td>Ministry of Finance, five house stipends corrected, May 1875</td>
+<td>NAJ, item 3018962</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>Ministry of Finance, house stipends of 18 peers, December 1871</td>
+<td>NAJ, items 2338531, 1395821</td>
+<td style="text-align: right;">none</td>
+</tr>
+</tbody>
+</table>
+<p>Of 537 figures in 221 rows of four of the documents in Table 2 that agents re-read on 14 November without seeing the transcription, 533 agreed with it, and Claude corrected the other 4 with my approval.</p>
+<p>On 26 November the page-level transcription had 14,405 rows and 21 columns, and the domain-level file had 283 rows and 306 columns. The files hi_only.csv and non_hi_by_source.csv had 71 and 236 columns, COLUMN_PROVENANCE.csv had 306 rows, and the list of reading errors had 1,126 entries. The page viewer showed 912 of the 970 half-pages.</p>
+<p>On 26 November Claude listed 296 printed items for which the page viewer and the page-level transcription give different figures. Two agents shown only enlarged images read 192 of them, and on 27 November a third agent compared their readings with both transcriptions. The readers agreed with the page viewer on 129 items and with the page-level transcription on 7. On 31 items the two transcriptions record different printed figures, on 20 items both agree with the page, and on 5 items the readers disagreed or matched neither transcription. The other 104 items differ only in how a number is computed or counted, or await my ruling. On 27 November Claude corrected 133 rows of the page-level transcription from those readings, 115 of them in characters or a figure read on the page and 18 in the arithmetic that turns the printed characters into a number, and changed the 56 cells of the domain-level file that take their value from those rows.</p>
+<p>Four limits listed in section 6 no longer stand. The retainer counts now come from lines read on the page, not from the 264 rows inserted on 24 June. Nihonmatsu’s households and persons are in the page-level transcription, and the 15 half-pages of the page viewer that have no row in it hold tables of contents, a colophon, two blank leaves and two lists of officials. Each troop total is the figure the domain’s pages print or the sum that the rules of 14 and 15 November give. Kokura and Toyotsu form one row. No random sample of the page-level transcription has been drawn since 30 May, so the share of its values in error is still unknown. The columns that divide troops by arm were not reset to the page. The six columns taken from a Japanese Wikipedia article remain in the domain-level file, and the rank column of section 6 still names Wikipedia as its source for 8 houses; this site shows none of these columns. On 26 November 182 rows of the page-level transcription had a note flagging them for removal.</p>
+</section>
+<section id="references" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
+<p>Crawcour, E. Sydney. 1989. “Economic Change in the Nineteenth Century.” In The Cambridge History of Japan, Volume 5: The Nineteenth Century, edited by Marius B. Jansen, 569–617. Cambridge: Cambridge University Press.</p>
+<p>Ōtsuka Takematsu, ed.&nbsp;1928–29. Hansei ichiran. 2 vols. Tokyo: Nihon Shiseki Kyōkai. Digitized by the National Diet Library, persistent IDs 1444759 and 1444774.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jedediahpidareese-coder\.github\.io\/hansei-ichiran-walkthrough\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Jedediah Pida-Reese, Creighton University</p>
+</div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../about.html">
+<p>About and how to cite</p>
+</a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+<p>Page images: National Diet Library Digital Collections</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,59 @@
+/* Reading-guide additions for the new site.
+   Loaded after reading-guide.css by each document page's front matter.
+
+   1. Fallback colour and font tokens. reading-guide.css uses the old site's
+      palette tokens (--crimson, --note-bar, ...). :where(:root) has zero
+      specificity, so any :root token the new site's own stylesheet defines
+      wins; these values apply only where the site defines none, so that the
+      toggle buttons and glosses stay visible. Values copied from the old
+      site's styles.css.
+   2. The headnote block and the translation note. */
+
+:where(:root) {
+  --paper-deep:   #F2ECDF;
+  --paper-rule:   #E2DAC8;
+  --ink:          #1A1F2C;
+  --ink-soft:     #4B4E5A;
+  --ink-faint:    #7B7C84;
+  --crimson:      #8B1F2F;
+  --gold:         #A88A4C;
+  --tip-bar:      #2F6E4A;
+  --note-bar:     #2E5781;
+  --note-bg:      #EBF0F6;
+  --important-bg: #F7EBED;
+  --warning-bar:  #B97A2D;
+  --warning-bg:   #FBEFD9;
+  --font-serif:   "EB Garamond", "Noto Serif JP", Georgia, "Times New Roman", serif;
+  --font-sans:    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-jp:      "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+.rg-headnote {
+  background: var(--paper-deep);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 0.7em 1em 0.2em;
+  margin: 0.4em 0 1.2em;
+  font-size: 0.95rem;
+}
+.rg-headnote p { margin: 0 0 0.45em; }
+.rg-headnote .rg-hn-lab {
+  display: inline-block;
+  min-width: 9.5em;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-weight: 700;
+}
+
+.rg-translation-note {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  margin: -0.3em 0 1.2em;
+}
+
+@media (max-width: 620px) {
+  .rg-headnote .rg-hn-lab { display: block; min-width: 0; }
+}
