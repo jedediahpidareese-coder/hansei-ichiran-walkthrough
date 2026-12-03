@@ -61,7 +61,7 @@
       if (d.names.vol1 && d.names.vol1 !== d.names.modern) { printed.push(d.names.vol1); }
       if (d.names.vol2 && d.names.vol2 !== d.names.modern && d.names.vol2 !== d.names.vol1) { printed.push(d.names.vol2); }
       if (printed.length) { h += "<br>Name as the survey prints it: " + esc(printed.join(", ")); }
-      if (d.seat_1869) { h += "<br>Province and seat, June 1869: " + esc(d.seat_1869); }
+      if (d.seat_1869) { h += "<br>Province and seat, sixth month of Meiji 2 (1869): " + esc(d.seat_1869); }
       if (d.lord_1869) { h += "<br>Lord appointed governor, June 1869: " + esc(d.lord_1869); }
       var v = d.v ? d.v[ly.id] : null;
       h += "<br><br>" + esc(ly.label) + ": ";
