@@ -4,7 +4,9 @@
 (function () {
   "use strict";
 
-  var COLORS = ["#f1eef6", "#bdc9e1", "#74a9cf", "#2b8cbe", "#045a8d"];
+  /* One blue in five steps, light to dark. The lightest step has a contrast of 2.04 to 1 with the
+     page colour #F8F4ED, so a domain in the lowest group is still visible on the map. */
+  var COLORS = ["#8db1d6", "#6992c0", "#4875a9", "#2a598f", "#11396a"];
   var NO_FIGURE = "#d9d9d9";
 
   function esc(s) {
@@ -15,6 +17,11 @@
 
   function fmt(v, decimals) {
     return Number(v).toLocaleString("en-US", { maximumFractionDigits: decimals, minimumFractionDigits: 0 });
+  }
+
+  /* The name as the domain pages give it: roman letters first, then the characters. */
+  function nameOf(d) {
+    return d.names.romanized ? d.names.romanized + " (" + d.names.modern + ")" : d.names.modern;
   }
 
   function classOf(v, breaks) {
@@ -47,7 +54,9 @@
       var ly = layers[current];
       var v = d && d.v ? d.v[ly.id] : null;
       var c = classOf(v, ly.breaks);
-      return { color: "#555555", weight: 0.6, fillOpacity: 0.85,
+      /* The line between two domains has the page colour, so that neighbours of the same group stay
+         apart. A domain with no figure is grey and close to the page colour, so its line is darker. */
+      return { color: c < 0 ? "#8f8b82" : "#F8F4ED", weight: 0.8, fillOpacity: 1,
                fillColor: c < 0 ? NO_FIGURE : COLORS[c] };
     }
 
@@ -55,8 +64,7 @@
       var slug = feature.properties.slug;
       var d = data.domains[slug];
       var ly = layers[current];
-      var h = "<div class=\"map-popup\"><strong>" + esc(d.names.modern) + "</strong>";
-      if (d.names.romanized) { h += " (" + esc(d.names.romanized) + ")"; }
+      var h = "<div class=\"map-popup\"><strong>" + esc(nameOf(d)) + "</strong>";
       var printed = [];
       if (d.names.vol1 && d.names.vol1 !== d.names.modern) { printed.push(d.names.vol1); }
       if (d.names.vol2 && d.names.vol2 !== d.names.modern && d.names.vol2 !== d.names.vol1) { printed.push(d.names.vol2); }
@@ -85,41 +93,47 @@
       onEachFeature: function (feature, layer) {
         layer.bindPopup(function () { return popup(feature); }, { maxWidth: 320 });
         var d = data.domains[feature.properties.slug];
-        if (d) { layer.bindTooltip(esc(d.names.modern), { sticky: true }); }
+        if (d) { layer.bindTooltip(esc(nameOf(d)), { sticky: true }); }
+        layer.on("mouseover", function () {
+          layer.setStyle({ weight: 2, color: "#1A1F2C" });
+          layer.bringToFront();
+        });
+        layer.on("mouseout", function () { geoLayer.resetStyle(layer); });
       }
     }).addTo(map);
     map.fitBounds(geoLayer.getBounds(), { padding: [10, 10] });
 
-    var legend = L.control({ position: "bottomright" });
-    legend.onAdd = function () {
-      this._div = L.DomUtil.create("div", "map-legend");
-      return this._div;
-    };
-    legend.update = function () {
+    /* The key to the colours is written into the element #map-legend, which the page puts above the
+       map. It is not a control on the map, so it never covers a domain. */
+    var legendEl = document.getElementById("map-legend");
+    function swatch(colour) {
+      return "<span class=\"map-legend-swatch\" style=\"background:" + colour + "\"></span>";
+    }
+    function updateLegend() {
+      if (!legendEl) { return; }
       var ly = layers[current];
-      var h = "<div class=\"map-legend-title\">" + esc(ly.label) + ", " + esc(ly.unit) + "</div>";
+      var h = "<div class=\"map-legend-items\">";
       var lo = ly.min;
       for (var i = 0; i <= ly.breaks.length; i++) {
         var hi = i < ly.breaks.length ? ly.breaks[i] : ly.max;
         if (i > 0 && hi <= ly.breaks[i - 1]) { continue; }
-        h += "<div><span class=\"map-legend-swatch\" style=\"display:inline-block;width:14px;height:12px;margin-right:6px;background:" +
-          COLORS[i] + "\"></span>" + esc(fmt(lo, ly.decimals)) + " to " + esc(fmt(hi, ly.decimals)) + "</div>";
+        h += "<span class=\"map-legend-item\">" + swatch(COLORS[i]) + esc(fmt(lo, ly.decimals)) + " to " +
+          esc(fmt(hi, ly.decimals)) + "</span>";
         lo = hi;
       }
-      h += "<div><span class=\"map-legend-swatch\" style=\"display:inline-block;width:14px;height:12px;margin-right:6px;background:" +
-        NO_FIGURE + "\"></span>No figure in this source (" + esc(ly.n_missing) + " drawn domains)</div>";
+      h += "<span class=\"map-legend-item\">" + swatch(NO_FIGURE) + "No figure in this source (" +
+        esc(ly.n_missing) + " drawn domains)</span></div>";
       h += "<div class=\"map-legend-count\">" + esc(ly.n_filled) + " of " + esc(data.n_drawn) +
         " drawn domains have a figure. The five colours divide them into five groups of about equal size.</div>";
-      this._div.innerHTML = h;
-    };
-    legend.addTo(map);
-    legend.update();
+      legendEl.innerHTML = h;
+    }
+    updateLegend();
 
     select.addEventListener("change", function () {
       current = parseInt(select.value, 10);
       geoLayer.setStyle(style);
       geoLayer.eachLayer(function (l) { if (l.isPopupOpen()) { l.closePopup(); } });
-      legend.update();
+      updateLegend();
     });
   }
 
